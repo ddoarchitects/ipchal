@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:41+09:00",
+ "updated": "2026-12-01T07:55+09:00",
  "error": "",
  "office": "부산광역시",
  "exclude_words": [
@@ -42,13 +42,13 @@
     "+3"
    ],
    "recommend": {
-    "amount": 10146607,
-    "rate": 89.555,
-    "safe_amount": 10228042,
-    "safe_rate": 90.274,
-    "assess": 99.506,
-    "basis": "부산광역시교육청 부산광역시동래교육지원청 과거 5건 사정률 중앙값 99.506% × 하한율 90%",
-    "cases": 5
+    "amount": 10184677,
+    "rate": 89.891,
+    "safe_amount": 10249192,
+    "safe_rate": 90.461,
+    "assess": 99.879,
+    "basis": "부산광역시교육청 부산광역시동래교육지원청 과거 28건 사정률 중앙값 99.879% × 하한율 90%",
+    "cases": 28
    },
    "first_seen": "2026-11-30"
   },
@@ -86,13 +86,13 @@
     "+3"
    ],
    "recommend": {
-    "amount": 9841630,
-    "rate": 89.469,
-    "safe_amount": 9989429,
-    "safe_rate": 90.813,
-    "assess": 99.41,
-    "basis": "부산광역시교육청 부산광역시서부교육지원청 과거 12건 사정률 중앙값 99.410% × 하한율 90%",
-    "cases": 12
+    "amount": 9844135,
+    "rate": 89.492,
+    "safe_amount": 9984853,
+    "safe_rate": 90.771,
+    "assess": 99.436,
+    "basis": "부산광역시교육청 부산광역시서부교육지원청 과거 29건 사정률 중앙값 99.436% × 하한율 90%",
+    "cases": 29
    },
    "first_seen": "2026-11-30"
   },
@@ -126,13 +126,13 @@
     "+3"
    ],
    "recommend": {
-    "amount": 725265273,
-    "rate": 84.796,
-    "safe_amount": 732077883,
-    "safe_rate": 85.592,
-    "assess": 99.818,
-    "basis": "예가 ±3% 용역 과거 3997건 사정률 중앙값 99.818% × 하한율 84.95%",
-    "cases": 3997
+    "amount": 721733704,
+    "rate": 84.383,
+    "safe_amount": 728127584,
+    "safe_rate": 85.13,
+    "assess": 99.332,
+    "basis": "강원특별자치도 평창군 과거 16건 사정률 중앙값 99.332% × 하한율 84.95%",
+    "cases": 16
    },
    "first_seen": "2026-11-30"
   },
@@ -255,13 +255,13 @@
     "+3"
    ],
    "recommend": {
-    "amount": 754428565,
-    "rate": 84.796,
-    "safe_amount": 761515115,
-    "safe_rate": 85.592,
-    "assess": 99.818,
-    "basis": "예가 ±3% 용역 과거 3997건 사정률 중앙값 99.818% × 하한율 84.95%",
-    "cases": 3997
+    "amount": 756089062,
+    "rate": 84.982,
+    "safe_amount": 763730445,
+    "safe_rate": 85.841,
+    "assess": 100.038,
+    "basis": "서울특별시 구로구 과거 10건 사정률 중앙값 100.038% × 하한율 84.95%",
+    "cases": 10
    },
    "first_seen": "2026-11-30"
   },
@@ -300,13 +300,13 @@
     "+3"
    ],
    "recommend": {
-    "amount": 1296497754,
-    "rate": 85.186,
-    "safe_amount": 1308502327,
-    "safe_rate": 85.975,
-    "assess": 100.278,
-    "basis": "경기도 화성시 과거 9건 사정률 중앙값 100.278% × 하한율 84.95%",
-    "cases": 9
+    "amount": 1294380631,
+    "rate": 85.047,
+    "safe_amount": 1308980700,
+    "safe_rate": 86.007,
+    "assess": 100.115,
+    "basis": "경기도 화성시 과거 18건 사정률 중앙값 100.115% × 하한율 84.95%",
+    "cases": 18
    },
    "first_seen": "2026-11-30"
   },
@@ -510,11 +510,11 @@
    "recommend": {
     "amount": 3354614881,
     "rate": 78.191,
-    "safe_amount": 3379769833,
-    "safe_rate": 78.778,
+    "safe_amount": 3371935742,
+    "safe_rate": 78.595,
     "assess": 100.252,
-    "basis": "국방부 국군재정관리단 과거 14건 사정률 중앙값 100.252% × 하한율 77.995%",
-    "cases": 14
+    "basis": "국방부 국군재정관리단 과거 18건 사정률 중앙값 100.252% × 하한율 77.995%",
+    "cases": 18
    },
    "first_seen": "2026-11-30"
   },
@@ -606,13 +606,13 @@
     "+3"
    ],
    "recommend": {
-    "amount": 3673353004,
-    "rate": 80.304,
-    "safe_amount": 3707857792,
+    "amount": 3673673167,
+    "rate": 80.311,
+    "safe_amount": 3707843071,
     "safe_rate": 81.058,
-    "assess": 99.818,
-    "basis": "예가 ±3% 용역 과거 3997건 사정률 중앙값 99.818% × 하한율 80.45%",
-    "cases": 3997
+    "assess": 99.827,
+    "basis": "예가 ±3% 용역 과거 7567건 사정률 중앙값 99.827% × 하한율 80.45%",
+    "cases": 7567
    },
    "first_seen": "2026-11-30"
   },
@@ -683,13 +683,13 @@
     "+2"
    ],
    "recommend": {
-    "amount": 706499234,
-    "rate": 87.753,
-    "safe_amount": 709430406,
-    "safe_rate": 88.117,
-    "assess": 100.295,
-    "basis": "국방과학연구소 과거 10건 사정률 중앙값 100.295% × 하한율 87.495%",
-    "cases": 10
+    "amount": 706014240,
+    "rate": 87.693,
+    "safe_amount": 708959993,
+    "safe_rate": 88.059,
+    "assess": 100.226,
+    "basis": "국방과학연구소 과거 27건 사정률 중앙값 100.226% × 하한율 87.495%",
+    "cases": 27
    },
    "first_seen": "2026-11-30"
   },
@@ -776,13 +776,13 @@
     "+2"
    ],
    "recommend": {
-    "amount": 397698332,
-    "rate": 88.516,
-    "safe_amount": 401383964,
-    "safe_rate": 89.336,
-    "assess": 99.742,
-    "basis": "인천국제공항공사 과거 8건 사정률 중앙값 99.742% × 하한율 88.745%",
-    "cases": 8
+    "amount": 398939370,
+    "rate": 88.792,
+    "safe_amount": 400960915,
+    "safe_rate": 89.242,
+    "assess": 100.053,
+    "basis": "인천국제공항공사 과거 17건 사정률 중앙값 100.053% × 하한율 88.745%",
+    "cases": 17
    },
    "first_seen": "2026-11-30"
   },
@@ -1450,6 +1450,37 @@
    "range": null,
    "recommend": null,
    "first_seen": "2026-11-30"
+  },
+  {
+   "number": "R26BK01857395",
+   "revision": 0,
+   "title": "[설계공모] 공주시 유용미생물 배양실 스마트 기반 구축사업 건축설계공모",
+   "group": "설계",
+   "category": "설계공모",
+   "agency": "충청남도 공주시",
+   "kind": "등록공고",
+   "region": "전국",
+   "regions": [],
+   "licenses": [],
+   "architect": false,
+   "closing": "",
+   "published": "2026-12-01 07:06:21",
+   "estimated": 181045455,
+   "budget": 199150000,
+   "notes": [
+    "공고문에서 참가등록 마감 확인"
+   ],
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01857395&bidPbancOrd=000",
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01857395&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "",
+   "contract": "수의계약",
+   "method": "설계공모-제안설계공모",
+   "lower_rate": "",
+   "price_race": false,
+   "base": null,
+   "range": null,
+   "recommend": null,
+   "first_seen": "2026-12-01"
   },
   {
    "number": "R26BK01858126",
