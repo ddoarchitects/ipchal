@@ -166,7 +166,7 @@ def message(new_items, items, now):
     """카톡 본문 (200자 안). 오늘 투찰 가능한 공고를 먼저, 마감 빠른 순으로."""
     today = [i for i in items if biddable_today(i, now)]
     closing_today = [i for i in today if date(i["closing"]).date() == now.date()]
-    lines = [f"[건축사 공고] {now:%m/%d}",
+    lines = [f"[디디오 입찰] {now:%m/%d}",
              f"오늘 투찰 가능 {len(today)}건(오늘마감 {len(closing_today)})",
              f"새 공고 {len(new_items)}건 · 진행 중 {len(items)}건"]
     for item in sorted(today, key=lambda i: i["closing"])[:4]:
@@ -224,7 +224,7 @@ def run(days, use_kakao, api_factory=PublicBids, award_factory=award_stats.award
     print(f"진행 중 {len(items)}건, 새 공고 {len(new_items)}건" + (f", 오류: {error}" if error else ""))
 
     if use_kakao:
-        text = (f"[나라장터 건축사 공고] 수집 실패\n{error}\n이전 목록을 보여 줍니다."
+        text = (f"[디디오 입찰] 수집 실패\n{error}\n이전 목록을 보여 줍니다."
                 if error else message(new_items, items, now))
         try:
             kakao.send(text, app_url())

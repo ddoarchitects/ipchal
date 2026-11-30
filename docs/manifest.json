@@ -1,6 +1,6 @@
 {
-  "name": "나라장터 건축사 공고",
-  "short_name": "건축사 공고",
+  "name": "디디오건축사사무소 입찰시스템",
+  "short_name": "디디오 입찰",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#f4f3f0",
