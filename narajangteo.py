@@ -5,7 +5,10 @@ from datetime import datetime, time, timedelta, timezone
 from decimal import Decimal, InvalidOperation
 import hashlib
 import json
+import os
 import re
+import subprocess
+from time import sleep
 from urllib.error import HTTPError, URLError
 from urllib.parse import unquote, urlencode, urlsplit
 from urllib.request import Request, urlopen
@@ -123,6 +126,30 @@ def decode_page(raw):
     raise ServiceError("조달청 API 응답 형식을 확인할 수 없습니다.")
 
 
+def curl_get(url, attempts=3):
+    """GitHub 서버에서는 파이썬 SSL 접속이 조달청에서 시간 초과되어 curl을 쓴다 (2026-11-30 확인)."""
+    for attempt in range(attempts):
+        done = subprocess.run(
+            ["curl", "-sS", "--max-time", "40", "-H", "Accept: application/json", "-w", "\n%{http_code}", url],
+            capture_output=True,
+        )
+        body, _, status = done.stdout.rpartition(b"\n")
+        if done.returncode == 0 and status.strip().isdigit():
+            if int(status) >= 400:
+                try:
+                    decode_page(body)
+                except ServiceError as failure:
+                    if "오류 코드" in str(failure):
+                        raise
+                raise ServiceError(f"조달청 API 접속 실패 (HTTP {int(status)})")
+            return body
+        if attempt == attempts - 1:
+            # curl 오류문에는 주소가 들어가지 않는다 (예: "curl: (28) Operation timed out").
+            message = done.stderr.decode("utf-8", "replace").strip().splitlines()[-1:] or ["알 수 없음"]
+            raise ServiceError(f"조달청 API에 접속하지 못했습니다. ({message[0][:120]})")
+        sleep(3)
+
+
 class PublicBids:
     def __init__(self, key):
         self.key = unquote(key)
@@ -131,10 +158,13 @@ class PublicBids:
         page, seen = 1, 0
         while True:
             query = urlencode(dict(params, serviceKey=self.key, type="json", pageNo=page, numOfRows=100))
-            request = Request(f"{BASE}{operation}?{query}", headers={"Accept": "application/json"})
+            url = f"{BASE}{operation}?{query}"
             try:
-                with urlopen(request, timeout=25) as response:
-                    items, total = decode_page(response.read())
+                if os.environ.get("G2B_HTTP") == "curl":
+                    items, total = decode_page(curl_get(url))
+                else:
+                    with urlopen(Request(url, headers={"Accept": "application/json"}), timeout=25) as response:
+                        items, total = decode_page(response.read())
             except HTTPError as error:
                 try:
                     decode_page(error.read())

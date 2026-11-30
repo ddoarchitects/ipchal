@@ -49,6 +49,7 @@ jobs:
           KAKAO_REFRESH_TOKEN: ${{ secrets.KAKAO_REFRESH_TOKEN }}
           KAKAO_NEW_TOKEN_FILE: ${{ runner.temp }}/kakao_refresh_token
           DAYS: ${{ github.event.inputs.days }}
+          G2B_HTTP: curl   # 파이썬 SSL 접속이 조달청에서 시간 초과되어 curl 사용
         run: |
           if [ -n "$DAYS" ]; then
             python -X utf8 daily.py --days "$DAYS"
