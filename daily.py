@@ -18,7 +18,7 @@ import sys
 import tempfile
 
 import kakao
-from narajangteo import KST, PublicBids, ServiceError, active, collect, date
+from narajangteo import BASIS, KST, SERVICES, PublicBids, ServiceError, active, collect, date
 
 ROOT = Path(__file__).resolve().parent
 SETTINGS = ROOT / "settings.json"
@@ -73,6 +73,56 @@ def group_of(bid):
     return "기타"
 
 
+PRICE_RACE = re.compile(r"적격심사|최저가|하한율|소액수의")
+
+
+def price_race(bid):
+    """복수예비가격 + 낙찰하한율 방식이라 투찰금액으로 당락이 갈리는 공고인가."""
+    if "공모" in bid.get("title", "") or bid.get("lower_rate", "") in {"", "100"}:
+        return False  # 설계공모는 작품 심사라 가격 추천이 의미 없다 (하한율 100으로 등록된 경우도 있음)
+    return bool(PRICE_RACE.search(bid.get("method", ""))) and "복수예가" in bid.get("prearng", "")
+
+
+def amount(text):
+    try:
+        number = int(float(str(text).replace(",", "")))
+        return number if number > 0 else None
+    except ValueError:
+        return None
+
+
+def enrich(api, bids, now):
+    """진행 중 공고에 투찰 시작일·낙찰방법(예전에 저장된 공고)과 기초금액을 채운다.
+
+    한 건이 실패해도 전체 수집은 계속한다. 호출 수: 공고당 0~2회.
+    """
+    for bid in bids:
+        try:
+            if "begin" not in bid:
+                rows = [r for r in api.rows(SERVICES, inqryDiv="2", bidNtceNo=bid["number"])
+                        if str(r.get("bidNtceOrd", "")).lstrip("0") == str(bid["revision"]).lstrip("0")]
+                row = rows[-1] if rows else {}
+                for key, field in (("begin", "bidBeginDt"), ("contract", "cntrctCnclsMthdNm"),
+                                   ("method", "sucsfbidMthdNm"), ("prearng", "prearngPrceDcsnMthdNm"),
+                                   ("lower_rate", "sucsfbidLwltRate")):
+                    bid[key] = str(row.get(field) or "").strip()
+            if price_race(bid) and not bid.get("base"):
+                rows = list(api.rows(BASIS, inqryDiv="2", bidNtceNo=bid["number"]))
+                if rows:
+                    row = rows[-1]
+                    bid["base"] = amount(row.get("bssamt"))
+                    bid["range"] = [row.get("rsrvtnPrceRngBgnRate", ""), row.get("rsrvtnPrceRngEndRate", "")]
+        except ServiceError as failure:
+            print(f"추가 정보 실패 {bid['number']}: {failure}")
+
+
+def biddable_today(item, now):
+    """오늘 안에 투찰서를 낼 수 있는가: 투찰 시작이 오늘 이전이고 아직 마감 전."""
+    begin, closing = date(item.get("begin", "")), date(item.get("closing", ""))
+    end_of_today = now.replace(hour=23, minute=59, second=59)
+    return bool(begin and closing and begin <= end_of_today and closing > now)
+
+
 def pick(bid, now, settings):
     """조건에 맞으면 화면용 항목을, 아니면 None을 돌려준다."""
     if not active(bid, now):
@@ -94,6 +144,9 @@ def pick(bid, now, settings):
         "estimated": bid["estimated"], "budget": bid["budget"],
         "notes": [*bid.get("exclusions", []), *bid.get("flags", [])],
         "url": bid["url"], "document": bid["document"],
+        "begin": bid.get("begin", ""), "contract": bid.get("contract", ""),
+        "method": bid.get("method", ""), "lower_rate": bid.get("lower_rate", ""),
+        "price_race": price_race(bid), "base": bid.get("base"), "range": bid.get("range"),
     }
 
 
@@ -107,20 +160,18 @@ def app_url():
     return "https://github.com"
 
 
-def message(new_items, total, now):
-    head = f"[나라장터 건축사 공고] {now:%m/%d}\n새 공고 {len(new_items)}건 · 진행 중 {total}건"
-    if not new_items:
-        return head + "\n오늘은 새 공고가 없습니다."
-    counts = {}
-    for item in new_items:
-        counts[item["group"]] = counts.get(item["group"], 0) + 1
-    head += "\n(" + ", ".join(f"{k} {v}" for k, v in counts.items()) + ")"
-    lines = []
-    for item in sorted(new_items, key=lambda i: i["closing"] or "9")[:5]:
+def message(new_items, items, now):
+    """카톡 본문 (200자 안). 오늘 투찰 가능한 공고를 먼저, 마감 빠른 순으로."""
+    today = [i for i in items if biddable_today(i, now)]
+    closing_today = [i for i in today if date(i["closing"]).date() == now.date()]
+    lines = [f"[건축사 공고] {now:%m/%d}",
+             f"오늘 투찰 가능 {len(today)}건(오늘마감 {len(closing_today)})",
+             f"새 공고 {len(new_items)}건 · 진행 중 {len(items)}건"]
+    for item in sorted(today, key=lambda i: i["closing"])[:4]:
         closing = date(item["closing"])
-        when = f"~{closing:%m/%d}" if closing else ""
-        lines.append(f"· [{item['group']}·{item['region']}] {item['title'][:28]} {when}")
-    return head + "\n" + "\n".join(lines)
+        when = "오늘" if closing.date() == now.date() else f"~{closing:%m/%d}"
+        lines.append(f"·{when} [{item['group']}] {item['title'][:18]}")
+    return "\n".join(lines)
 
 
 def run(days, use_kakao, api_factory=PublicBids):
@@ -137,10 +188,12 @@ def run(days, use_kakao, api_factory=PublicBids):
             raise ServiceError("공공데이터포털 인증키(G2B_SERVICE_KEY)가 설정되지 않았습니다.")
         last = date(saved.get("updated", ""))
         start = min(now, last) - timedelta(days=1) if last and not days else now - timedelta(days=(days or 14) - 1)
-        notices = collect(api_factory(key), start, now, saved.get("notices", {}), settings["office"])
+        api = api_factory(key)
+        notices = collect(api, start, now, saved.get("notices", {}), settings["office"])
         # 마감 후 60일 지난 공고는 지운다 (파일이 계속 커지지 않게).
         cutoff = now - timedelta(days=60)
         notices = {n: b for n, b in notices.items() if not (date(b["closing"]) and date(b["closing"]) < cutoff)}
+        enrich(api, [b for b in notices.values() if pick(b, now, settings)], now)
         write_json(STATE, {"updated": now.isoformat(), "notices": notices})
     except ServiceError as failure:
         error = str(failure)
@@ -162,7 +215,7 @@ def run(days, use_kakao, api_factory=PublicBids):
 
     if use_kakao:
         text = (f"[나라장터 건축사 공고] 수집 실패\n{error}\n이전 목록을 보여 줍니다."
-                if error else message(new_items, len(items), now))
+                if error else message(new_items, items, now))
         try:
             kakao.send(text, app_url())
             print("카카오톡 알림을 보냈습니다.")

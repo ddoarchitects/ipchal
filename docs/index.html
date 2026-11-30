@@ -35,6 +35,9 @@
   .tag.연구 { background: var(--research); } .tag.기타 { background: var(--etc); }
   .tag.region { background: #eef0f1; color: var(--ink); }
   .tag.new { background: var(--new); }
+  .tag.today { background: var(--accent); }
+  .rec { background: #eef2f4; border-radius: 8px; padding: 8px 10px; font-size: 13px; margin-bottom: 8px; }
+  .rec b { font-size: 15px; }
   .dday { margin-left: auto; font-size: 13px; font-weight: 700; color: var(--accent); }
   .dday.soon { color: var(--warn); }
   h2 { font-size: 16px; margin: 2px 0 4px; line-height: 1.4; font-weight: 600; }
@@ -68,7 +71,7 @@
   </footer>
 </main>
 <script>
-const GROUPS = ["전체", "설계", "감리", "연구", "기타"];
+const GROUPS = ["전체", "오늘 투찰", "설계", "감리", "연구", "기타"];
 const REGIONS = ["전체", "전국", "부산"];
 const state = { group: "전체", region: "전체", q: "", items: [] };
 const $ = (id) => document.getElementById(id);
@@ -90,6 +93,12 @@ function dday(s) { const d = parse(s); if (!d) return ["", false];
   const kstDay = (t) => Math.floor((t + 9 * 3600e3) / 86400e3);
   const days = kstDay(d.getTime()) - kstDay(Date.now());
   return [days === 0 ? "오늘 마감" : `D-${days}`, days <= 2]; }
+function biddableToday(b) {
+  const begin = parse(b.begin), close = parse(b.closing); if (!begin || !close) return false;
+  const kstDay = (t) => Math.floor((t + 9 * 3600e3) / 86400e3);
+  return kstDay(begin.getTime()) <= kstDay(Date.now()) && close - Date.now() > 0;
+}
+function wonFull(n) { return n ? Math.round(n).toLocaleString() + "원" : ""; }
 function won(n) { if (!n) return ""; return n >= 1e8 ? (n / 1e8).toFixed(2).replace(/\.?0+$/, "") + "억원" : Math.round(n / 1e4).toLocaleString() + "만원"; }
 
 function buttons(id, list, key) {
@@ -97,19 +106,30 @@ function buttons(id, list, key) {
   $(id).onclick = (e) => { const v = e.target.dataset.v; if (!v) return; state[key] = v; buttons(id, list, key); draw(); };
 }
 
+function recommend(b) {
+  if (!b.price_race) return "";
+  const r = b.recommend;
+  if (!r) return b.base ? '<div class="rec">추천금액: 과거 낙찰 자료를 모으는 중입니다</div>' : '<div class="rec">추천금액: 기초금액 공개 후 계산됩니다</div>';
+  return `<div class="rec">추천 투찰금액 <b>${wonFull(r.amount)}</b><br>기초금액 대비 ${r.rate}% · ${esc(r.basis)}</div>`;
+}
+
 function card(b, today) {
   const [dd, soon] = dday(b.closing);
   const money = [["추정가격", won(b.estimated)], ["배정예산", won(b.budget)]].filter((x) => x[1]);
-  const rows = [["입찰마감", fmt(b.closing)], ["공고일", fmt(b.published)], ...money];
+  const rows = [["투찰시작", fmt(b.begin)], ["입찰마감", fmt(b.closing)], ["공고일", fmt(b.published)], ...money];
+  if (b.method) rows.push(["낙찰방법", b.method.split("-")[0] + (b.lower_rate ? ` (하한율 ${b.lower_rate}%)` : "")]);
+  if (b.base) rows.push(["기초금액", wonFull(b.base) + (b.range && b.range[0] ? ` (예가 ${b.range[0]}~${b.range[1]}%)` : "")]);
   const notes = [b.regions.length ? "참가가능지역: " + b.regions.join(", ") : "지역제한 없음",
     b.licenses.length ? "면허제한: " + b.licenses.join(", ") : "면허제한 목록 없음", ...b.notes];
   return `<article>
     <div class="tags"><span class="tag ${esc(b.group)}">${esc(b.group)}</span>
       <span class="tag region">${esc(b.region)}</span>
+      ${biddableToday(b) ? '<span class="tag today">오늘 투찰</span>' : ""}
       ${b.first_seen === today ? '<span class="tag new">NEW</span>' : ""}
       <span class="dday ${soon ? "soon" : ""}">${dd}</span></div>
     <h2>${esc(b.title)}</h2>
     <p class="agency">${esc(b.agency)} · ${esc(b.number)}-${String(b.revision).padStart(3, "0")} ${esc(b.kind)}</p>
+    ${recommend(b)}
     <dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join("")}</dl>
     <details><summary>참가 조건 보기</summary><ul>${notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul></details>
     <div class="links"><a href="${esc(b.url)}" target="_blank" rel="noopener">나라장터 원문</a>
@@ -122,7 +142,7 @@ function draw() {
   const today = state.updated ? state.updated.slice(0, 10) : "";
   const shown = state.items.filter((b) =>
     (dday(b.closing)[0] !== "마감") &&
-    (state.group === "전체" || b.group === state.group) &&
+    (state.group === "전체" || (state.group === "오늘 투찰" ? biddableToday(b) : b.group === state.group)) &&
     (state.region === "전체" || (state.region === "전국" ? b.region === "전국" : b.region !== "전국")) &&
     (!q || (b.title + b.agency).toLowerCase().includes(q)));
   const fresh = shown.filter((b) => b.first_seen === today).length;

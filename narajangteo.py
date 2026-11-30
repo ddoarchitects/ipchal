@@ -22,6 +22,7 @@ SEARCH = "getBidPblancListInfoServcPPSSrch02"
 OTHER = "getBidPblancListInfoEtcPPSSrch02"
 LICENSES = "getBidPblancListInfoLicenseLimit02"
 REGIONS = "getBidPblancListInfoPrtcptPsblRgn02"
+BASIS = "getBidPblancListInfoServcBsisAmount02"   # 기초금액·예가 범위
 ARCHITECT = re.compile(r"(?<!\d)4817(?!\d)|건축사\s*사무소")
 TITLE_TYPES = [
     ("설계공모", r"설계.{0,5}공모|공모.{0,5}설계"),
@@ -318,6 +319,10 @@ def classify(row, restrictions, locations, industry_match, office, previous=None
         "pq_deadline": value(row, "pqApplDocRcptDt"),
         "estimated": positive_amount(row, "presmptPrce"), "budget": positive_amount(row, "asignBdgtAmt"),
         "url": url, "document": g2b_link(value(row, "stdNtceDocUrl")),
+        # 투찰 기간·가격 결정 방식 (추천금액 계산용)
+        "begin": value(row, "bidBeginDt"), "contract": value(row, "cntrctCnclsMthdNm"),
+        "method": value(row, "sucsfbidMthdNm"), "prearng": value(row, "prearngPrceDcsnMthdNm"),
+        "lower_rate": value(row, "sucsfbidLwltRate"),
     }
 
 
