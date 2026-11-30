@@ -26,9 +26,10 @@ TITLE_TYPES = [
     ("감리·사업관리", r"감리|건설사업관리"),
     ("건축기획", r"건축\s*기획|공공건축\s*사업계획"),
     ("건축설계", r"건축.{0,6}설계|설계\s*용역|기본\s*(?:및\s*)?실시\s*설계|실시\s*설계"),
-    ("연구", r"연구|학술\s*용역"),
+    ("연구", r"연구(?!원|재단|소|센터|단|기관)|학술\s*용역"),
 ]
 BUILDING = re.compile(r"건축|신축|증축|리모델링|공간재구조화|개축|청사|학교|내진|그린스마트|해체")
+RESEARCH_TOPIC = re.compile(r"건축|공간|시설|청사|건립|주거(?!래)|주택|도시|경관|리모델링|재생|노후\s*건물")
 OTHER_TRADE = re.compile(r"소방|전기|통신|조경|상하수도|도로|하천|교량|토목|기계설비|전시")
 CITY_ALIASES = dict(zip(
     ("서울", "부산", "대구", "인천", "광주", "대전", "울산", "세종", "경기", "강원",
@@ -171,6 +172,11 @@ def category(row):
             continue
         if label in {"설계공모", "건축기획", "해체"}:
             return label
+        if label == "연구":
+            # '학교'·'대학교'만으로는 건축 연구가 아니다 (예: 교육과정 연구).
+            if RESEARCH_TOPIC.search(title):
+                return label
+            continue
         if BUILDING.search(title) and not OTHER_TRADE.search(title):
             return label
         if re.search(r"건축\s*(?:공사\s*)?(?:설계|감리)|건축사", title):

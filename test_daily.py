@@ -69,6 +69,22 @@ class DailyTests(unittest.TestCase):
                 daily.run(14, True, Fixture)
                 self.assertIn("새 공고 0건", sent[1])
 
+    def test_region_label_with_new_province_names(self):
+        office = "부산광역시"
+        self.assertEqual(daily.region_label([], office), "전국")
+        self.assertEqual(daily.region_label(["부산광역시"], office), "부산")
+        self.assertEqual(daily.region_label(["부산광역시 해운대구"], office), "부산 일부 구·군")
+        self.assertIsNone(daily.region_label(["전남광주통합특별시 완도군"], office))
+        self.assertEqual(daily.region_label(["경상남도", "부산광역시"], office), "부산")
+
+    def test_research_needs_building_topic(self):
+        from narajangteo import category
+        self.assertEqual(category({"bidNtceNm": "동국대학교 생성형 AI 의존 비교 연구 용역"}), "")
+        self.assertEqual(category({"bidNtceNm": "공공건축 기본구상 연구용역"}), "연구")
+        # 실제 공고(2026-11)에서 잘못 잡혔던 예
+        self.assertEqual(category({"bidNtceNm": "한국연구재단 주거래은행 사업자 선정"}), "")
+        self.assertEqual(category({"bidNtceNm": "한국과학기술연구원 체육시설 관리용역계약"}), "")
+
     def test_api_failure_keeps_previous_list(self):
         def broken(_key):
             raise daily.ServiceError("조달청 API에 접속하지 못했습니다.")

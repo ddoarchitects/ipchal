@@ -18,7 +18,7 @@ import sys
 import tempfile
 
 import kakao
-from narajangteo import KST, PublicBids, ServiceError, active, collect, date, region_state
+from narajangteo import KST, PublicBids, ServiceError, active, collect, date
 
 ROOT = Path(__file__).resolve().parent
 SETTINGS = ROOT / "settings.json"
@@ -26,14 +26,24 @@ STATE = ROOT / "state" / "notices.json"
 SEEN = ROOT / "state" / "seen.json"
 OUTPUT = ROOT / "docs" / "data" / "bids.json"
 
-# region_state() 결과 → 화면에 보일 이름. 여기 없는 값(다른 지역 제한)은 뺀다.
-REGION_LABELS = {
-    "전국": "전국",
-    "API 지역 목록 없음": "전국",
-    "본점과 지역 표기 일치": "부산",
-    "시·군·구 확인": "부산 일부 구·군",
-    "지역 표기 확인": "지역 확인 필요",
-}
+NATIONWIDE = {"전국", "전국(지역제한없음)", "지역제한없음", "제한없음"}
+
+
+def region_label(regions, office):
+    """참가가능지역 목록 → '전국' / '부산' / '부산 일부 구·군', 다른 지역 제한이면 None.
+
+    행정구역 이름이 바뀌어도(예: 전남광주통합특별시) 흔들리지 않도록
+    '사무소 시·도 이름이 들어 있는지'만 본다.
+    """
+    cleaned = [re.sub(r"\s+", " ", r).strip() for r in regions if r.strip()]
+    if not cleaned or all(r.replace(" ", "") in NATIONWIDE for r in cleaned):
+        return "전국"
+    city = office.split()[0]
+    short = city[:2]  # 부산광역시 → 부산
+    mine = [r for r in cleaned if r.split()[0] in {city, short}]
+    if not mine:
+        return None
+    return "부산" if any(len(r.split()) == 1 for r in mine) else "부산 일부 구·군"
 
 
 def read_json(path, default):
@@ -56,6 +66,8 @@ def group_of(bid):
         return "감리"
     if label == "연구":
         return "연구"
+    if "설계" in title:
+        return "설계"
     if label in {"설계공모", "건축설계", "건축기획", "해체"}:
         return "설계"
     return "기타"
@@ -67,7 +79,7 @@ def pick(bid, now, settings):
         return None
     if re.search("|".join(map(re.escape, settings["exclude_words"])), bid["title"].replace(" ", "")):
         return None
-    region = REGION_LABELS.get(region_state(bid["regions"], settings["office"]))
+    region = region_label(bid["regions"], settings["office"])
     if not region:
         return None
     # 면허 제한이 있는데 건축사사무소가 없으면 건축사는 단독으로 낼 수 없다.
