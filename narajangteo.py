@@ -152,14 +152,15 @@ def curl_get(url, attempts=3):
 
 
 class PublicBids:
-    def __init__(self, key):
+    def __init__(self, key, base=BASE, page_size=100):
         self.key = unquote(key)
+        self.base, self.page_size = base, page_size
 
     def rows(self, operation, **params):
         page, seen = 1, 0
         while True:
-            query = urlencode(dict(params, serviceKey=self.key, type="json", pageNo=page, numOfRows=100))
-            url = f"{BASE}{operation}?{query}"
+            query = urlencode(dict(params, serviceKey=self.key, type="json", pageNo=page, numOfRows=self.page_size))
+            url = f"{self.base}{operation}?{query}"
             try:
                 if os.environ.get("G2B_HTTP") == "curl":
                     items, total = decode_page(curl_get(url))

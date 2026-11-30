@@ -17,6 +17,7 @@ import re
 import sys
 import tempfile
 
+import award_stats
 import kakao
 from narajangteo import BASIS, KST, SERVICES, PublicBids, ServiceError, active, collect, date
 
@@ -24,6 +25,7 @@ ROOT = Path(__file__).resolve().parent
 SETTINGS = ROOT / "settings.json"
 STATE = ROOT / "state" / "notices.json"
 SEEN = ROOT / "state" / "seen.json"
+HISTORY = ROOT / "state" / "award_history.json"
 OUTPUT = ROOT / "docs" / "data" / "bids.json"
 
 NATIONWIDE = {"전국", "전국(지역제한없음)", "지역제한없음", "제한없음"}
@@ -174,7 +176,7 @@ def message(new_items, items, now):
     return "\n".join(lines)
 
 
-def run(days, use_kakao, api_factory=PublicBids):
+def run(days, use_kakao, api_factory=PublicBids, award_factory=award_stats.award_api):
     settings = read_json(SETTINGS, {})
     key = os.environ.get("G2B_SERVICE_KEY", "").strip()
     if not key:
@@ -199,7 +201,15 @@ def run(days, use_kakao, api_factory=PublicBids):
         error = str(failure)
         notices = saved.get("notices", {})
 
+    history = read_json(HISTORY, {})
+    if key:
+        fetched = award_stats.update_history(award_factory(key), history, now)
+        write_json(HISTORY, history)
+        print(f"낙찰 자료: 새로 {fetched}일, 보관 {len(history.get('days', []))}일 · {len(history.get('bids', {}))}건")
+
     items = [entry for entry in (pick(b, now, settings) for b in notices.values()) if entry]
+    for item in items:
+        item["recommend"] = award_stats.recommend(item, history)
     items.sort(key=lambda i: (i["closing"] or "9999", i["number"]))
     seen = read_json(SEEN, {})
     new_items = [i for i in items if i["number"] not in seen] if not error else []

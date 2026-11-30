@@ -110,7 +110,9 @@ function recommend(b) {
   if (!b.price_race) return "";
   const r = b.recommend;
   if (!r) return b.base ? '<div class="rec">추천금액: 과거 낙찰 자료를 모으는 중입니다</div>' : '<div class="rec">추천금액: 기초금액 공개 후 계산됩니다</div>';
-  return `<div class="rec">추천 투찰금액 <b>${wonFull(r.amount)}</b><br>기초금액 대비 ${r.rate}% · ${esc(r.basis)}</div>`;
+  return `<div class="rec">추천 투찰금액 <b>${wonFull(r.amount)}</b> (기초 대비 ${r.rate}%)<br>
+    안전 투찰금액 ${wonFull(r.safe_amount)} (기초 대비 ${r.safe_rate}%)<br>
+    <span style="color:var(--sub)">${esc(r.basis)}. 추천은 과거 기준 하한선 이상일 확률 약 50%, 안전은 약 90%. 통계 참고값이며 낙찰을 보장하지 않습니다.</span></div>`;
 }
 
 function card(b, today) {

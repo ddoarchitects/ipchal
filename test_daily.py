@@ -49,6 +49,46 @@ class Fixture:
         raise AssertionError(operation)
 
 
+class NoAwards:
+    def __init__(self, _key):
+        pass
+
+    def rows(self, operation, **params):
+        return []
+
+
+class AwardTests(unittest.TestCase):
+    def test_fetch_day_and_recommend(self):
+        import award_stats
+        from datetime import date
+
+        class Api:
+            def rows(self, operation, **params):
+                if operation == award_stats.OPENING:
+                    return [{"bidNtceNo": f"B{i}", "bidNtceOrd": "000", "bidClsfcNo": "0", "rbidNo": "000",
+                             "dminsttNm": "부산광역시교육청"} for i in range(6)]
+                rows = []
+                for i in range(6):
+                    for j in range(15):
+                        rows.append({"bidNtceNo": f"B{i}", "bidNtceOrd": "000", "bidClsfcNo": "0", "rbidNo": "000",
+                                     "bssamt": "10000000", "plnprc": str(9_950_000 + i * 20_000),
+                                     "bsisPlnprc": str(9_700_000 + j * 40_000)})
+                return rows
+        day = award_stats.fetch_day(Api(), date(2026, 11, 26))
+        self.assertEqual(len(day), 6)
+        self.assertEqual(next(iter(day.values()))[2], 3)          # 예비가격 ±3%
+        history = {"bids": day}
+        item = {"price_race": True, "base": 20_000_000, "lower_rate": "90", "range": ["-3", "+3"],
+                "agency": "부산광역시교육청"}
+        rec = award_stats.recommend(item, history)
+        # 사정률 99.5~100.5, 중앙값 100.0 → 20,000,000 × 100.0% × 90% = 18,000,000
+        self.assertEqual(rec["amount"], 18_000_000)
+        self.assertGreater(rec["safe_amount"], rec["amount"])
+        self.assertIn("부산광역시교육청 과거 6건", rec["basis"])
+        self.assertIsNone(award_stats.recommend(dict(item, price_race=False), history))
+        self.assertIsNone(award_stats.recommend(dict(item, range=["-2", "+2"]), history))
+
+
 class DailyTests(unittest.TestCase):
     def test_filters_and_message(self):
         with tempfile.TemporaryDirectory() as root:
@@ -59,14 +99,14 @@ class DailyTests(unittest.TestCase):
             sent = []
             with patch.multiple(daily, **files), patch.dict("os.environ", {"G2B_SERVICE_KEY": "x"}), \
                     patch.object(daily.kakao, "send", lambda text, url: sent.append(text)):
-                self.assertEqual(daily.run(14, True, Fixture), 0)
+                self.assertEqual(daily.run(14, True, Fixture, NoAwards), 0)
                 data = json.loads(files["OUTPUT"].read_text(encoding="utf-8"))
                 got = {i["number"]: (i["group"], i["region"]) for i in data["items"]}
                 self.assertEqual(got, {"A1": ("설계", "전국"), "A2": ("감리", "부산"), "A6": ("연구", "전국")})
                 self.assertIn("새 공고 3건", sent[0])
                 self.assertLessEqual(len(daily.kakao.clip(sent[0])), 200)
                 # 다음 날 다시 돌리면 같은 공고는 '새 공고'가 아니다.
-                daily.run(14, True, Fixture)
+                daily.run(14, True, Fixture, NoAwards)
                 self.assertIn("새 공고 0건", sent[1])
 
     def test_region_label_with_new_province_names(self):
@@ -94,7 +134,7 @@ class DailyTests(unittest.TestCase):
                          SETTINGS=path / "settings.json")
             files["SETTINGS"].write_text(json.dumps(SETTINGS), encoding="utf-8")
             with patch.multiple(daily, **files), patch.dict("os.environ", {"G2B_SERVICE_KEY": "secret-x"}):
-                self.assertEqual(daily.run(14, False, broken), 1)
+                self.assertEqual(daily.run(14, False, broken, NoAwards), 1)
                 text = files["OUTPUT"].read_text(encoding="utf-8")
                 self.assertIn("접속하지 못했습니다", text)
                 self.assertNotIn("secret-x", text)
