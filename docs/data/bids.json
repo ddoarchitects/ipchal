@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T17:43+09:00",
- "error": "조달청 API에 접속하지 못했습니다.",
+ "updated": "2026-11-30T17:46+09:00",
+ "error": "조달청 API에 접속하지 못했습니다. (TimeoutError: _ssl.c:994: The handshake operation timed out)",
  "office": "부산광역시",
  "exclude_words": [
   "건설사업관리",
