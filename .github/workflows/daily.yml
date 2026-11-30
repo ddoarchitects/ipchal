@@ -32,6 +32,13 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: 조달청 서버 접속 확인 (진단용, 키 없이)
+        continue-on-error: true
+        run: |
+          curl -sS -o /dev/null --max-time 30 \
+            -w "apis.data.go.kr 응답 %{http_code}, 연결 %{time_connect}s, 전체 %{time_total}s\n" \
+            "https://apis.data.go.kr/1230000/ad/BidPublicInfoService02/getBidPblancListInfoServc02" || echo "접속 실패"
+
       - name: 공고 수집 + 카카오톡 알림
         id: run
         continue-on-error: true

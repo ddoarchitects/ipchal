@@ -142,8 +142,9 @@ class PublicBids:
                     if "오류 코드" in str(failure):
                         raise failure from None
                 raise ServiceError(f"조달청 API 접속 실패 (HTTP {error.code})") from None
-            except (URLError, TimeoutError, OSError):
-                raise ServiceError("조달청 API에 접속하지 못했습니다.") from None
+            except (URLError, TimeoutError, OSError) as error:
+                reason = getattr(error, "reason", error)
+                raise ServiceError(f"조달청 API에 접속하지 못했습니다. ({type(reason).__name__}: {reason})") from None
             yield from items
             seen += len(items)
             if seen >= total:
