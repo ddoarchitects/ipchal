@@ -85,8 +85,11 @@ function fmt(s) { const d = parse(s); if (!d) return "원문 확인";
   const k = new Date(d.getTime() + 9 * 3600e3); const p = (n) => String(n).padStart(2, "0");
   return `${k.getUTCFullYear()}.${p(k.getUTCMonth()+1)}.${p(k.getUTCDate())} ${p(k.getUTCHours())}:${p(k.getUTCMinutes())}`; }
 function dday(s) { const d = parse(s); if (!d) return ["", false];
-  const ms = d - Date.now(); if (ms < 0) return ["마감", true];
-  const days = Math.floor(ms / 86400e3); return [days === 0 ? "오늘 마감" : `D-${days}`, days <= 2]; }
+  if (d - Date.now() < 0) return ["마감", true];
+  // 한국 날짜 기준으로 며칠 남았는지 센다 (내일 오전 마감 = D-1).
+  const kstDay = (t) => Math.floor((t + 9 * 3600e3) / 86400e3);
+  const days = kstDay(d.getTime()) - kstDay(Date.now());
+  return [days === 0 ? "오늘 마감" : `D-${days}`, days <= 2]; }
 function won(n) { if (!n) return ""; return n >= 1e8 ? (n / 1e8).toFixed(2).replace(/\.?0+$/, "") + "억원" : Math.round(n / 1e4).toLocaleString() + "만원"; }
 
 function buttons(id, list, key) {
