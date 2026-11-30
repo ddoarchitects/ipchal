@@ -1,0 +1,85 @@
+name: 매일 아침 공고 수집
+
+on:
+  schedule:
+    - cron: "0 22 * * *"   # 매일 오전 7시(한국시간). GitHub 사정으로 수십 분 늦을 수 있음
+  workflow_dispatch:        # Actions 탭에서 'Run workflow'로 바로 실행
+    inputs:
+      days:
+        description: "처음부터 다시 모을 날 수 (비우면 이어서)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 공고 수집 + 카카오톡 알림
+        id: run
+        continue-on-error: true
+        env:
+          G2B_SERVICE_KEY: ${{ secrets.G2B_SERVICE_KEY }}
+          KAKAO_REST_KEY: ${{ secrets.KAKAO_REST_KEY }}
+          KAKAO_CLIENT_SECRET: ${{ secrets.KAKAO_CLIENT_SECRET }}
+          KAKAO_REFRESH_TOKEN: ${{ secrets.KAKAO_REFRESH_TOKEN }}
+          KAKAO_NEW_TOKEN_FILE: ${{ runner.temp }}/kakao_refresh_token
+          DAYS: ${{ github.event.inputs.days }}
+        run: |
+          if [ -n "$DAYS" ]; then
+            python -X utf8 daily.py --days "$DAYS"
+          else
+            python -X utf8 daily.py
+          fi
+
+      - name: 카카오 리프레시 토큰이 새로 나왔으면 Secret 갱신
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+          TOKEN_FILE: ${{ runner.temp }}/kakao_refresh_token
+        run: |
+          if [ -s "$TOKEN_FILE" ]; then
+            if [ -n "$GH_TOKEN" ]; then
+              gh secret set KAKAO_REFRESH_TOKEN --repo "$GITHUB_REPOSITORY" < "$TOKEN_FILE"
+              echo "KAKAO_REFRESH_TOKEN을 새 값으로 바꿨습니다."
+            else
+              echo "::warning::카카오 리프레시 토큰이 새로 나왔지만 GH_PAT이 없어 저장하지 못했습니다. README의 '토큰 자동 갱신'을 보세요."
+            fi
+          fi
+
+      - name: 수집 결과 저장
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data state
+          git diff --cached --quiet || git commit -m "공고 업데이트 $(TZ=Asia/Seoul date +%Y-%m-%d)"
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - id: deploy
+        uses: actions/deploy-pages@v4
+
+      - name: 수집 단계 실패 표시
+        if: steps.run.outcome == 'failure'
+        run: |
+          echo "::error::수집 또는 카카오톡 알림이 실패했습니다. '공고 수집 + 카카오톡 알림' 단계 기록을 확인하세요."
+          exit 1

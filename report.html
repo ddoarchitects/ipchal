@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>건축사사무소 입찰공고</title>
+<style>
+  :root { font-family: "Malgun Gothic", system-ui, sans-serif; color: #132b25; background: #f2f5f1; line-height: 1.6; }
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  header { background: #193e34; color: white; padding: 2.8rem max(1.15rem, calc((100vw - 68rem)/2)); }
+  header p { color: #d8eee3; margin: .35rem 0 1.15rem; }
+  h1 { margin: 0; font-size: clamp(1.6rem, 5vw, 2.75rem); letter-spacing: -.045em; }
+  h2 { margin: .3rem 0; font-size: 1.13rem; overflow-wrap: anywhere; }
+  main { max-width: 70.3rem; margin: auto; padding: 1.25rem 1.15rem 3rem; }
+  a { color: #145843; text-underline-offset: .2em; }
+  header a { color: #fff; }
+  nav { display: flex; gap: .6rem 1.15rem; flex-wrap: wrap; }
+  .filters { display: flex; align-items: end; gap: .9rem 1.25rem; flex-wrap: wrap; margin: 1.35rem 0 .5rem; }
+  label { display: inline-flex; flex-direction: column; gap: .25rem; font-size: .9rem; }
+  input, select { color: inherit; font: inherit; accent-color: #246651; }
+  input[type=search], select { border: 1px solid #9daea4; background: white; border-radius: .35rem; padding: .5rem .6rem; min-height: 42px; }
+  #total { margin: .45rem 0 1.1rem; color: #456058; }
+  .warning { background: #fff1cd; color: #592d04; border: 1px solid #deba72; padding: .65rem .9rem; margin: 0 0 1rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr)); gap: 1rem; }
+  .bid { background: #fff; border: 1px solid #d5dfd7; padding: 1.15rem; border-radius: .65rem; display: flex; flex-direction: column; }
+  [hidden] { display: none !important; }
+  .meta { display: flex; flex-wrap: wrap; gap: .35rem; font-size: .78rem; }
+  .meta span { background: #e7f1eb; padding: .1rem .42rem; border-radius: .25rem; }
+  .meta span:empty { display: none; }
+  .agency { margin: .1rem 0; font-size: .85rem; color: #52655f; }
+  dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: .4rem 1rem; margin: .8rem 0; }
+  dt { font-size: .76rem; color: #4a6058; }
+  dd { margin: 0; font-size: .91rem; font-weight: 600; }
+  details { margin: .45rem 0 .7rem; }
+  summary { cursor: pointer; width: fit-content; }
+  ul { margin: .4rem 0; padding-left: 1.4rem; }
+  .links { display: flex; flex-wrap: wrap; gap: .45rem .9rem; margin-top: auto; font-size: .9rem; }
+  .links a { display: inline-flex; align-items: center; min-height: 2.5rem; font-weight: 700; }
+  .secondary { font-weight: normal !important; }
+  footer { margin-top: 1.5rem; padding-top: .9rem; border-top: 1px solid #becfc3; font-size: .88rem; }
+</style>
+<header>
+  <h1>건축사사무소 입찰공고</h1>
+  <p>사업 위치 전국 · 본점 $site · 마지막 수집 $updated</p>
+  <nav aria-label="건축HUB">
+    <a href="$alerts">카카오톡 알림 등록</a>
+    <a href="https://www.hub.go.kr/portal/pbp/bpi/idx-bpi-list.do">건축HUB 공개 입찰 목록</a>
+  </nav>
+</header>
+<main>
+  $warning
+  <section class="filters" aria-label="공고 필터">
+    <label>공고명·기관명<input id="search" type="search" placeholder="예: 행정복지센터"></label>
+    <label>업무<select id="category"><option value="">전체</option>$options</select></label>
+    <label>참가 조건<select id="status">
+      <option value="eligible">단독 가능 ($count)</option>
+      <option value="review">원문 확인 대기 ($pending)</option>
+      <option value="excluded">조건 제외 ($excluded)</option>
+    </select></label>
+  </section>
+  <p id="total" aria-live="polite">공고 $count건</p>
+  <section class="grid" aria-label="공고 목록">$notices</section>
+  $cancelled
+  <footer>단독 가능 목록은 최신 공고문에서 업체 소재지, 단독 참가, 추가 면허·실적·별도 자격 및 다음 마감을 확인한 공고를 표시합니다.</footer>
+</main>
+<script>
+  const search = document.getElementById('search');
+  const category = document.getElementById('category');
+  const status = document.getElementById('status');
+  const cards = [...document.querySelectorAll('.bid')];
+  const total = document.getElementById('total');
+
+  function filter() {
+    const text = search.value.trim().toLowerCase();
+    const now = Date.now();
+    let shown = 0;
+    for (const card of cards) {
+      card.hidden = (category.value && card.dataset.category !== category.value)
+        || card.dataset.status !== status.value
+        || (card.dataset.deadline && Date.parse(card.dataset.deadline) <= now)
+        || (text && !card.textContent.toLowerCase().includes(text));
+      if (!card.hidden) shown += 1;
+    }
+    total.textContent = shown ? '공고 ' + shown + '건' : '현재 조건에 표시할 공고가 없습니다.';
+  }
+
+  for (const field of [search, category, status]) {
+    field.addEventListener('input', filter);
+  }
+  filter();
+</script>
+</html>

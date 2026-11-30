@@ -1,0 +1,9 @@
+{
+  "name": "나라장터 건축사 공고",
+  "short_name": "건축사 공고",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f3f0",
+  "theme_color": "#3f4a56",
+  "lang": "ko"
+}

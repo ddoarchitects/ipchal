@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>나라장터 건축사 공고</title>
+<meta name="theme-color" content="#3f4a56">
+<link rel="manifest" href="manifest.json">
+<style>
+  :root {
+    --bg: #f4f3f0; --card: #fff; --ink: #24292f; --sub: #66707a; --line: #dedbd5;
+    --accent: #4c6a7d; --design: #6d7f69; --super: #8a7457; --research: #6f6584; --etc: #7a7a7a;
+    --warn: #9a5a4a; --new: #b0703d;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif; }
+  header { background: #3f4a56; color: #fff; padding: 18px 16px 14px; position: sticky; top: 0; z-index: 2; }
+  header h1 { margin: 0; font-size: 19px; font-weight: 700; }
+  header p { margin: 4px 0 0; font-size: 13px; opacity: .8; }
+  main { max-width: 820px; margin: 0 auto; padding: 12px 12px 60px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 10px; }
+  .bar button { border: 1px solid var(--line); background: #fff; color: var(--ink); border-radius: 18px;
+    padding: 7px 13px; font-size: 14px; font-family: inherit; cursor: pointer; }
+  .bar button.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+  input[type=search] { width: 100%; padding: 10px 12px; font-size: 15px; border: 1px solid var(--line);
+    border-radius: 8px; margin-bottom: 8px; font-family: inherit; }
+  .summary { font-size: 13px; color: var(--sub); margin: 6px 2px 10px; }
+  .error { background: #f6e9e4; color: var(--warn); border-radius: 8px; padding: 10px 12px; font-size: 14px; }
+  article { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 13px 14px;
+    margin-bottom: 10px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 6px; align-items: center; }
+  .tag { font-size: 12px; padding: 2px 8px; border-radius: 10px; color: #fff; }
+  .tag.설계 { background: var(--design); } .tag.감리 { background: var(--super); }
+  .tag.연구 { background: var(--research); } .tag.기타 { background: var(--etc); }
+  .tag.region { background: #eef0f1; color: var(--ink); }
+  .tag.new { background: var(--new); }
+  .dday { margin-left: auto; font-size: 13px; font-weight: 700; color: var(--accent); }
+  .dday.soon { color: var(--warn); }
+  h2 { font-size: 16px; margin: 2px 0 4px; line-height: 1.4; font-weight: 600; }
+  .agency { font-size: 13px; color: var(--sub); margin: 0 0 8px; }
+  dl { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; font-size: 13px; margin: 0 0 8px; }
+  dt { color: var(--sub); } dd { margin: 0; }
+  details { font-size: 13px; color: var(--sub); margin-bottom: 8px; }
+  details ul { margin: 4px 0 0; padding-left: 18px; }
+  .links a { display: inline-block; font-size: 14px; color: var(--accent); text-decoration: none;
+    border: 1px solid var(--accent); border-radius: 6px; padding: 5px 11px; margin-right: 6px; }
+  .empty { text-align: center; color: var(--sub); padding: 40px 0; }
+  footer { font-size: 12px; color: var(--sub); line-height: 1.6; margin-top: 20px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>나라장터 건축사 공고</h1>
+  <p id="meta">불러오는 중…</p>
+</header>
+<main>
+  <div id="error"></div>
+  <input type="search" id="q" placeholder="공고명·기관명 검색">
+  <div class="bar" id="groups"></div>
+  <div class="bar" id="regions"></div>
+  <div class="summary" id="summary"></div>
+  <div id="list"></div>
+  <footer>
+    전국(지역제한 없음) 공고와 부산 지역제한 공고 중 건축사사무소가 참가할 수 있는 설계·감리·연구 용역입니다.
+    제외 단어: <span id="excl"></span>.<br>
+    자동 분류 결과이므로 공동도급·실적·PQ 등 참가 자격은 반드시 나라장터 원문에서 확인하세요.
+  </footer>
+</main>
+<script>
+const GROUPS = ["전체", "설계", "감리", "연구", "기타"];
+const REGIONS = ["전체", "전국", "부산"];
+const state = { group: "전체", region: "전체", q: "", items: [] };
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+function parse(s) {
+  if (!s) return null;
+  let t = String(s).trim().replace(" ", "T");
+  if (/^\d{4}-\d\d-\d\dT\d\d:\d\d$/.test(t)) t += ":00";
+  if (!/(Z|[+-]\d\d:\d\d)$/.test(t)) t += "+09:00";   // 나라장터 시각은 한국시간
+  const d = new Date(t); return isNaN(d) ? null : d;
+}
+function fmt(s) { const d = parse(s); if (!d) return "원문 확인";
+  const k = new Date(d.getTime() + 9 * 3600e3); const p = (n) => String(n).padStart(2, "0");
+  return `${k.getUTCFullYear()}.${p(k.getUTCMonth()+1)}.${p(k.getUTCDate())} ${p(k.getUTCHours())}:${p(k.getUTCMinutes())}`; }
+function dday(s) { const d = parse(s); if (!d) return ["", false];
+  const ms = d - Date.now(); if (ms < 0) return ["마감", true];
+  const days = Math.floor(ms / 86400e3); return [days === 0 ? "오늘 마감" : `D-${days}`, days <= 2]; }
+function won(n) { if (!n) return ""; return n >= 1e8 ? (n / 1e8).toFixed(2).replace(/\.?0+$/, "") + "억원" : Math.round(n / 1e4).toLocaleString() + "만원"; }
+
+function buttons(id, list, key) {
+  $(id).innerHTML = list.map((v) => `<button data-v="${v}" class="${state[key] === v ? "on" : ""}">${v}</button>`).join("");
+  $(id).onclick = (e) => { const v = e.target.dataset.v; if (!v) return; state[key] = v; buttons(id, list, key); draw(); };
+}
+
+function card(b, today) {
+  const [dd, soon] = dday(b.closing);
+  const money = [["추정가격", won(b.estimated)], ["배정예산", won(b.budget)]].filter((x) => x[1]);
+  const rows = [["입찰마감", fmt(b.closing)], ["공고일", fmt(b.published)], ...money];
+  const notes = [b.regions.length ? "참가가능지역: " + b.regions.join(", ") : "지역제한 없음",
+    b.licenses.length ? "면허제한: " + b.licenses.join(", ") : "면허제한 목록 없음", ...b.notes];
+  return `<article>
+    <div class="tags"><span class="tag ${esc(b.group)}">${esc(b.group)}</span>
+      <span class="tag region">${esc(b.region)}</span>
+      ${b.first_seen === today ? '<span class="tag new">NEW</span>' : ""}
+      <span class="dday ${soon ? "soon" : ""}">${dd}</span></div>
+    <h2>${esc(b.title)}</h2>
+    <p class="agency">${esc(b.agency)} · ${esc(b.number)}-${String(b.revision).padStart(3, "0")} ${esc(b.kind)}</p>
+    <dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join("")}</dl>
+    <details><summary>참가 조건 보기</summary><ul>${notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul></details>
+    <div class="links"><a href="${esc(b.url)}" target="_blank" rel="noopener">나라장터 원문</a>
+      ${b.document ? `<a href="${esc(b.document)}" target="_blank" rel="noopener">공고문</a>` : ""}</div>
+  </article>`;
+}
+
+function draw() {
+  const q = state.q.trim().toLowerCase();
+  const today = state.updated ? state.updated.slice(0, 10) : "";
+  const shown = state.items.filter((b) =>
+    (dday(b.closing)[0] !== "마감") &&
+    (state.group === "전체" || b.group === state.group) &&
+    (state.region === "전체" || (state.region === "전국" ? b.region === "전국" : b.region !== "전국")) &&
+    (!q || (b.title + b.agency).toLowerCase().includes(q)));
+  const fresh = shown.filter((b) => b.first_seen === today).length;
+  $("summary").textContent = `${shown.length}건 표시 · 오늘 새로 올라온 공고 ${fresh}건 · 마감 빠른 순`;
+  $("list").innerHTML = shown.length ? shown.map((b) => card(b, today)).join("") : '<p class="empty">조건에 맞는 공고가 없습니다.</p>';
+}
+
+fetch("data/bids.json?t=" + Date.now()).then((r) => r.json()).then((data) => {
+  state.items = data.items || []; state.updated = data.updated;
+  $("meta").textContent = `업데이트 ${fmt(data.updated)} · 기준 ${data.office}`;
+  $("excl").textContent = (data.exclude_words || []).join(", ");
+  if (data.error) $("error").innerHTML = `<p class="error">최근 수집 실패: ${esc(data.error)}<br>이전에 받은 목록을 보여 줍니다.</p>`;
+  buttons("groups", GROUPS, "group"); buttons("regions", REGIONS, "region"); draw();
+}).catch(() => { $("meta").textContent = "아직 수집된 데이터가 없습니다."; });
+$("q").oninput = (e) => { state.q = e.target.value; draw(); };
+</script>
+</body>
+</html>
