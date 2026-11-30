@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:50:04.888328+09:00",
+ "updated": "2026-11-30T23:41:12.396790+09:00",
  "notices": {
   "R26BK01838248": {
    "number": "R26BK01838248",
@@ -432,7 +432,12 @@
    "estimated": 130122727,
    "budget": 143135000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01839669&bidPbancOrd=001",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01839669&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01839669&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "",
+   "contract": "수의계약",
+   "method": "설계공모-제안설계공모",
+   "prearng": "비예가",
+   "lower_rate": ""
   },
   "R26BK01839959": {
    "number": "R26BK01839959",
@@ -632,7 +637,12 @@
    "estimated": 266857273,
    "budget": 293543000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01842104&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01842104&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01842104&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05",
+   "begin": "",
+   "contract": "일반경쟁",
+   "method": "제한적최저가(낙찰하한율)-제한적최저가(낙찰하한율)",
+   "prearng": "복수예가",
+   "lower_rate": "100"
   },
   "R26BK01842531": {
    "number": "R26BK01842531",
@@ -703,7 +713,17 @@
    "estimated": 408450000,
    "budget": 449295000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01842490&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01842490&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01842490&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-12-15 14:00:00",
+   "contract": "일반경쟁",
+   "method": "적격심사제-추정가격이 5억원 미만 고시금액(안전점검/정밀안전진단은 1억원, 설계/감리는 2천만원) 이상인 용역",
+   "prearng": "복수예가",
+   "lower_rate": "88.745",
+   "base": 449295000,
+   "range": [
+    "-2",
+    "+2"
+   ]
   },
   "R26BK01842867": {
    "number": "R26BK01842867",
@@ -740,7 +760,12 @@
    "estimated": 1614260453,
    "budget": 1775686498,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01842867&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01842867&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01842867&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05",
+   "begin": "",
+   "contract": "수의계약",
+   "method": "설계공모-제안설계공모",
+   "prearng": "비예가",
+   "lower_rate": ""
   },
   "R26BK01843369": {
    "number": "R26BK01843369",
@@ -854,7 +879,12 @@
    "estimated": 640000000,
    "budget": 704000000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01839783&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01839783&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01839783&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=05",
+   "begin": "",
+   "contract": "수의계약",
+   "method": "설계공모-제안설계공모",
+   "prearng": "비예가",
+   "lower_rate": ""
   },
   "R26BK01845254": {
    "number": "R26BK01845254",
@@ -1004,7 +1034,12 @@
    "estimated": 165863636,
    "budget": 182450000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01847451&bidPbancOrd=001",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01847451&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01847451&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "",
+   "contract": "수의계약",
+   "method": "설계공모-제안설계공모",
+   "prearng": "비예가",
+   "lower_rate": ""
   },
   "R26BK01847499": {
    "number": "R26BK01847499",
@@ -1066,7 +1101,12 @@
    "estimated": 58500000,
    "budget": 65000000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01848338&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01848338&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01848338&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-12-03 09:00:00",
+   "contract": "일반경쟁",
+   "method": "협상에의한계약-협상에 의한 낙찰자 결정(엔지니어링)",
+   "prearng": "비예가",
+   "lower_rate": ""
   },
   "R26BK01849280": {
    "number": "R26BK01849280",
@@ -1382,7 +1422,12 @@
    "estimated": 249860000,
    "budget": 274846000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01836923&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01836923&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01836923&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03",
+   "begin": "2026-11-19 10:00:00",
+   "contract": "일반경쟁",
+   "method": "협상에의한계약-협상에 의한 낙찰자 결정",
+   "prearng": "복수예가",
+   "lower_rate": ""
   },
   "R26BK01839061": {
    "number": "R26BK01839061",
@@ -2459,7 +2504,12 @@
    "estimated": 444135455,
    "budget": 488549000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01834978&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01834978&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01834978&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "",
+   "contract": "수의계약",
+   "method": "설계공모-일반설계공모",
+   "prearng": "비예가",
+   "lower_rate": ""
   },
   "R26BK01835213": {
    "number": "R26BK01835213",
@@ -3372,7 +3422,12 @@
    "estimated": 2881818182,
    "budget": 3170000000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01727714&bidPbancOrd=001",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01727714&bidPbancOrd=001&fileType=&fileSeq=4&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01727714&bidPbancOrd=001&fileType=&fileSeq=4&prcmBsneSeCd=05",
+   "begin": "",
+   "contract": "일반경쟁",
+   "method": "최저가낙찰제-최저가낙찰자",
+   "prearng": "비예가",
+   "lower_rate": ""
   },
   "R26BK01840633": {
    "number": "R26BK01840633",
@@ -3694,7 +3749,12 @@
    "estimated": 594528182,
    "budget": 653981000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01842989&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01842989&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01842989&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "",
+   "contract": "일반경쟁",
+   "method": "제한적최저가(낙찰하한율)-제한적최저가(낙찰하한율)",
+   "prearng": "복수예가",
+   "lower_rate": "100"
   },
   "R26BK01842551": {
    "number": "R26BK01842551",
@@ -3722,7 +3782,17 @@
    "estimated": 855309568,
    "budget": 855309568,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01842551&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01842551&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01842551&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-11-27 10:00:00",
+   "contract": "일반경쟁",
+   "method": "제한적최저가(낙찰하한율)-제한적최저가(낙찰하한율)",
+   "prearng": "복수예가",
+   "lower_rate": "84.95",
+   "base": 855309568,
+   "range": [
+    "-3",
+    "+3"
+   ]
   },
   "R26BK01843129": {
    "number": "R26BK01843129",
@@ -3980,7 +4050,12 @@
    "estimated": 1894127273,
    "budget": 2083540000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01846175&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01846175&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01846175&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "",
+   "contract": "수의계약",
+   "method": "설계공모-제안설계공모",
+   "prearng": "비예가",
+   "lower_rate": ""
   },
   "R26BK01846010": {
    "number": "R26BK01846010",
@@ -4180,7 +4255,12 @@
    "estimated": 424920000,
    "budget": 467412000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01847136&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01847136&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01847136&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=05",
+   "begin": "",
+   "contract": "수의계약",
+   "method": "설계공모-제안설계공모",
+   "prearng": "비예가",
+   "lower_rate": ""
   },
   "R26BK01847291": {
    "number": "R26BK01847291",
@@ -4210,7 +4290,12 @@
    "estimated": 672623273,
    "budget": 739885600,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01847291&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01847291&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01847291&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "",
+   "contract": "수의계약",
+   "method": "설계공모-일반설계공모",
+   "prearng": "비예가",
+   "lower_rate": ""
   },
   "R26BK01847651": {
    "number": "R26BK01847651",
@@ -4442,7 +4527,12 @@
    "estimated": 1308636364,
    "budget": 1439500000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01849622&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01849622&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01849622&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "",
+   "contract": "수의계약",
+   "method": "설계공모-일반설계공모",
+   "prearng": "비예가",
+   "lower_rate": ""
   },
   "R26BK01850056": {
    "number": "R26BK01850056",
@@ -4472,7 +4562,12 @@
    "estimated": 417667273,
    "budget": 459434000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01850056&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01850056&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01850056&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "",
+   "contract": "수의계약",
+   "method": "설계공모-일반설계공모",
+   "prearng": "비예가",
+   "lower_rate": ""
   },
   "R26BK01850260": {
    "number": "R26BK01850260",
@@ -4530,7 +4625,12 @@
    "estimated": 55909091,
    "budget": 61500000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01858549&bidPbancOrd=001",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01858549&bidPbancOrd=001&fileType=&fileSeq=4&prcmBsneSeCd=03"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01858549&bidPbancOrd=001&fileType=&fileSeq=4&prcmBsneSeCd=03",
+   "begin": "2026-11-27 10:00:00",
+   "contract": "제한경쟁",
+   "method": "협상에의한계약-협상에 의한 낙찰자 결정",
+   "prearng": "비예가",
+   "lower_rate": ""
   },
   "R26BK01858351": {
    "number": "R26BK01858351",
@@ -4563,7 +4663,12 @@
    "estimated": 218181818,
    "budget": 242134000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01858351&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01858351&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01858351&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+   "begin": "2026-12-04 10:00:00",
+   "contract": "제한경쟁",
+   "method": "협상에의한계약-협상에 의한 낙찰자 결정",
+   "prearng": "비예가",
+   "lower_rate": ""
   },
   "R26BK01858308": {
    "number": "R26BK01858308",
@@ -4596,7 +4701,12 @@
    "estimated": 300000000,
    "budget": 330000000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01858308&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01858308&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01858308&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+   "begin": "2027-01-04 10:00:00",
+   "contract": "일반경쟁",
+   "method": "협상에의한계약-협상에 의한 낙찰자 결정",
+   "prearng": "비예가",
+   "lower_rate": ""
   },
   "R26BK01862151": {
    "number": "R26BK01862151",
@@ -4629,7 +4739,12 @@
    "estimated": 96049091,
    "budget": 105654000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862151&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01862151&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01862151&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+   "begin": "2026-11-27 15:00:00",
+   "contract": "제한경쟁",
+   "method": "협상에의한계약-협상에 의한 낙찰자 결정",
+   "prearng": "비예가",
+   "lower_rate": ""
   },
   "R26BK01864398": {
    "number": "R26BK01864398",
@@ -4657,7 +4772,12 @@
    "estimated": 1300526364,
    "budget": 1430579000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864398&bidPbancOrd=001",
-   "document": ""
+   "document": "",
+   "begin": "2026-12-04 10:00:00",
+   "contract": "일반경쟁",
+   "method": "적격심사제-관리규정외 수기심사(총점입력)",
+   "prearng": "복수예가",
+   "lower_rate": "81.995"
   },
   "R26BK01865287": {
    "number": "R26BK01865287",
@@ -4695,7 +4815,12 @@
    "estimated": 1300526364,
    "budget": 1430579000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865287&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01865287&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01865287&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03",
+   "begin": "2026-12-04 10:00:00",
+   "contract": "일반경쟁",
+   "method": "적격심사제-관리규정외 수기심사(총점입력)",
+   "prearng": "복수예가",
+   "lower_rate": "81.995"
   },
   "R26BK01850631": {
    "number": "R26BK01850631",
@@ -4824,7 +4949,12 @@
    "estimated": 1079170000,
    "budget": 1187087000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01851256&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01851256&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01851256&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05",
+   "begin": "",
+   "contract": "수의계약",
+   "method": "설계공모-제안설계공모",
+   "prearng": "비예가",
+   "lower_rate": ""
   },
   "R26BK01851087": {
    "number": "R26BK01851087",
@@ -4996,7 +5126,17 @@
    "estimated": 10300000,
    "budget": 11330000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01848708&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01848708&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01848708&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-11-27 09:00:00",
+   "contract": "수의계약",
+   "method": "소액수의견적-소액수의견적(2인 이상 견적 제출)",
+   "prearng": "복수예가",
+   "lower_rate": "90",
+   "base": 11330000,
+   "range": [
+    "-3",
+    "+3"
+   ]
   },
   "R26BK01848953": {
    "number": "R26BK01848953",
@@ -5056,7 +5196,12 @@
    "estimated": 518000000,
    "budget": 569800000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01855418&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01855418&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01855418&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "",
+   "contract": "수의계약",
+   "method": "설계공모-일반설계공모",
+   "prearng": "비예가",
+   "lower_rate": ""
   },
   "R26BK01855031": {
    "number": "R26BK01855031",
@@ -5194,7 +5339,17 @@
    "estimated": 10000000,
    "budget": 11000000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01856142&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01856142&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01856142&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-11-25 16:00:00",
+   "contract": "수의계약",
+   "method": "소액수의견적-소액수의견적(2인 이상 견적 제출)",
+   "prearng": "복수예가",
+   "lower_rate": "90",
+   "base": 11000000,
+   "range": [
+    "-3",
+    "+3"
+   ]
   },
   "R26BK01856784": {
    "number": "R26BK01856784",
@@ -5383,7 +5538,17 @@
    "estimated": 1569024367,
    "budget": 1725926804,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01852993&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01852993&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01852993&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-12-03 10:00:00",
+   "contract": "일반경쟁",
+   "method": "제한적최저가(낙찰하한율)-제한적최저가(낙찰하한율)",
+   "prearng": "복수예가",
+   "lower_rate": "84.95",
+   "base": 1521953636,
+   "range": [
+    "-3",
+    "+3"
+   ]
   },
   "R26BK01857287": {
    "number": "R26BK01857287",
@@ -5486,7 +5651,12 @@
    "estimated": 291508182,
    "budget": 320659000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859089&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01859089&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01859089&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-12-15 00:00:00",
+   "contract": "일반경쟁",
+   "method": "적격심사제-건축사법에 따른 설계용역 5억원 미만 1억원 이상인 P.Q대상 기술용역 평가기준",
+   "prearng": "복수예가",
+   "lower_rate": "88.745"
   },
   "R26BK01858401": {
    "number": "R26BK01858401",
@@ -5678,7 +5848,17 @@
    "estimated": 3941037078,
    "budget": 4376062000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861389&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01861389&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01861389&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-12-07 10:00:00",
+   "contract": "일반경쟁",
+   "method": "적격심사제-관리규정외 수기심사(총점입력)",
+   "prearng": "복수예가",
+   "lower_rate": "77.995",
+   "base": 4290256860,
+   "range": [
+    "-2",
+    "+2"
+   ]
   },
   "R26BK01861954": {
    "number": "R26BK01861954",
@@ -5850,7 +6030,12 @@
    "estimated": 48691000,
    "budget": 53560000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864302&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01864302&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01864302&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-11-30 19:00:00",
+   "contract": "수의계약",
+   "method": "소액수의견적-소액수의견적(2인 이상 견적 제출)",
+   "prearng": "복수예가",
+   "lower_rate": "88"
   },
   "R26BK01864440": {
    "number": "R26BK01864440",
@@ -5882,7 +6067,12 @@
    "estimated": 478578182,
    "budget": 526436000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864440&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01864440&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01864440&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "",
+   "contract": "수의계약",
+   "method": "설계공모-제안설계공모",
+   "prearng": "비예가",
+   "lower_rate": ""
   },
   "R26BK01865013": {
    "number": "R26BK01865013",
@@ -5916,7 +6106,12 @@
    "estimated": 125208182,
    "budget": 137729000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865013&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01865013&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01865013&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "",
+   "contract": "수의계약",
+   "method": "설계공모-제안설계공모",
+   "prearng": "비예가",
+   "lower_rate": ""
   },
   "R26BK01863775": {
    "number": "R26BK01863775",
@@ -5948,7 +6143,12 @@
    "estimated": 35190000,
    "budget": 38709000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863775&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01863775&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01863775&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-12-02 00:00:00",
+   "contract": "수의계약",
+   "method": "소액수의견적-소액수의견적(2인 이상 견적 제출)",
+   "prearng": "복수예가",
+   "lower_rate": "88"
   },
   "R26BK01865188": {
    "number": "R26BK01865188",
@@ -5980,7 +6180,12 @@
    "estimated": 43934545,
    "budget": 48328000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865188&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01865188&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01865188&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-11-30 18:00:00",
+   "contract": "수의계약",
+   "method": "소액수의견적-소액수의견적(2인 이상 견적 제출)",
+   "prearng": "복수예가",
+   "lower_rate": "88"
   },
   "R26BK01864496": {
    "number": "R26BK01864496",
@@ -6012,7 +6217,12 @@
    "estimated": 34820000,
    "budget": 38302000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864496&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01864496&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01864496&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-12-02 00:00:00",
+   "contract": "수의계약",
+   "method": "소액수의견적-소액수의견적(2인 이상 견적 제출)",
+   "prearng": "복수예가",
+   "lower_rate": "88"
   },
   "R26BK01865387": {
    "number": "R26BK01865387",
@@ -6042,7 +6252,12 @@
    "estimated": 128278182,
    "budget": 141106000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865387&bidPbancOrd=001",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01865387&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01865387&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "",
+   "contract": "수의계약",
+   "method": "설계공모-일반설계공모",
+   "prearng": "비예가",
+   "lower_rate": ""
   },
   "R26BK01865831": {
    "number": "R26BK01865831",
@@ -6074,7 +6289,12 @@
    "estimated": 36733636,
    "budget": 40407000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865831&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01865831&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01865831&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-12-01 12:00:00",
+   "contract": "수의계약",
+   "method": "소액수의견적-소액수의견적(2인 이상 견적 제출)",
+   "prearng": "복수예가",
+   "lower_rate": "88"
   },
   "R26BK01866201": {
    "number": "R26BK01866201",
@@ -6106,7 +6326,12 @@
    "estimated": 33485455,
    "budget": 36834000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866201&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866201&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866201&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-12-02 10:00:00",
+   "contract": "수의계약",
+   "method": "소액수의견적-소액수의견적(2인 이상 견적 제출)",
+   "prearng": "복수예가",
+   "lower_rate": "88"
   },
   "R26BK01866314": {
    "number": "R26BK01866314",
@@ -6138,7 +6363,12 @@
    "estimated": 9538182,
    "budget": 10492000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866314&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866314&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866314&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-12-02 10:00:00",
+   "contract": "수의계약",
+   "method": "소액수의견적-소액수의견적(2인 이상 견적 제출)",
+   "prearng": "복수예가",
+   "lower_rate": "90"
   },
   "R26BK01865723": {
    "number": "R26BK01865723",
@@ -6170,7 +6400,12 @@
    "estimated": 210512358,
    "budget": 231563594,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865723&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01865723&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01865723&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05",
+   "begin": "2026-12-04 10:00:00",
+   "contract": "제한경쟁",
+   "method": "적격심사제-추정가격이 고시금액 미만(건축사법에 따른 설계는 1억원 미만)인 기술용역 평가기준",
+   "prearng": "복수예가",
+   "lower_rate": "89.745"
   },
   "R26BK01866532": {
    "number": "R26BK01866532",
@@ -6202,7 +6437,12 @@
    "estimated": 23507273,
    "budget": 25858000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866532&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866532&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866532&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-11-30 17:00:00",
+   "contract": "수의계약",
+   "method": "소액수의견적-소액수의견적(2인 이상 견적 제출)",
+   "prearng": "복수예가",
+   "lower_rate": "88"
   },
   "R26BK01866524": {
    "number": "R26BK01866524",
@@ -6234,7 +6474,12 @@
    "estimated": 7472727,
    "budget": 8220000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866524&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866524&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866524&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-12-02 10:00:00",
+   "contract": "수의계약",
+   "method": "소액수의견적-소액수의견적(2인 이상 견적 제출)",
+   "prearng": "복수예가",
+   "lower_rate": "90"
   },
   "R26BK01858126": {
    "number": "R26BK01858126",
@@ -6271,7 +6516,12 @@
    "estimated": 590591818,
    "budget": 649651000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01858126&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01858126&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01858126&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=05",
+   "begin": "",
+   "contract": "수의계약",
+   "method": "설계공모-일반설계공모",
+   "prearng": "비예가",
+   "lower_rate": ""
   },
   "R26BK01848894": {
    "number": "R26BK01848894",
@@ -6457,7 +6707,12 @@
    "estimated": 54545455,
    "budget": 60000000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01856913&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01856913&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01856913&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+   "begin": "",
+   "contract": "제한경쟁",
+   "method": "협상에의한계약-협상에 의한 낙찰자 결정",
+   "prearng": "비예가",
+   "lower_rate": ""
   },
   "R26BK01856511": {
    "number": "R26BK01856511",
@@ -6485,7 +6740,12 @@
    "estimated": 60000000,
    "budget": 66000000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01856511&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01856511&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01856511&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+   "begin": "2026-12-04 10:00:00",
+   "contract": "제한경쟁",
+   "method": "협상에의한계약-협상에 의한 낙찰자 결정(SW사업)",
+   "prearng": "비예가",
+   "lower_rate": ""
   },
   "R26BK01858609": {
    "number": "R26BK01858609",
@@ -6635,7 +6895,12 @@
    "estimated": 10020545,
    "budget": 11022600,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865036&bidPbancOrd=000",
-   "document": ""
+   "document": "",
+   "begin": "2026-11-30 13:00:00",
+   "contract": "수의계약",
+   "method": "수의시담-수의시담",
+   "prearng": "단일예가",
+   "lower_rate": ""
   },
   "R26BK01862558": {
    "number": "R26BK01862558",
@@ -6667,7 +6932,12 @@
    "estimated": 109090909,
    "budget": 121344200,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862558&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01862558&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01862558&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+   "begin": "2026-12-09 10:00:00",
+   "contract": "제한경쟁",
+   "method": "협상에의한계약-협상에 의한 낙찰자 결정",
+   "prearng": "비예가",
+   "lower_rate": ""
   },
   "R26BK01865218": {
    "number": "R26BK01865218",
@@ -6695,7 +6965,12 @@
    "estimated": 44545455,
    "budget": 49000000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865218&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01865218&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01865218&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+   "begin": "2026-11-30 17:30:00",
+   "contract": "일반경쟁",
+   "method": "협상에의한계약-협상에 의한 낙찰자 결정",
+   "prearng": "비예가",
+   "lower_rate": ""
   },
   "R26BK01850673": {
    "number": "R26BK01850673",
@@ -6723,7 +6998,12 @@
    "estimated": 405181669,
    "budget": 445699836,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01850673&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01850673&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01850673&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-12-02 09:00:00",
+   "contract": "일반경쟁",
+   "method": "제한적최저가(낙찰하한율)-제한적최저가(낙찰하한율)",
+   "prearng": "복수예가",
+   "lower_rate": "84.95"
   },
   "R26BK01850813": {
    "number": "R26BK01850813",
@@ -6837,7 +7117,12 @@
    "estimated": 661462727,
    "budget": 727609000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01850826&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01850826&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01850826&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "",
+   "contract": "수의계약",
+   "method": "설계공모-일반설계공모",
+   "prearng": "비예가",
+   "lower_rate": ""
   },
   "R26BK01851439": {
    "number": "R26BK01851439",
@@ -7040,7 +7325,12 @@
    "estimated": 310805455,
    "budget": 341886000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01852808&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01852808&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01852808&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "",
+   "contract": "수의계약",
+   "method": "설계공모-제안설계공모",
+   "prearng": "비예가",
+   "lower_rate": ""
   },
   "R26BK01832578": {
    "number": "R26BK01832578",
@@ -7236,7 +7526,17 @@
    "estimated": 808820008,
    "budget": 889702009,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01853643&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01853643&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01853643&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-12-03 10:00:00",
+   "contract": "일반경쟁",
+   "method": "제한적최저가(낙찰하한율)-제한적최저가(낙찰하한율)",
+   "prearng": "복수예가",
+   "lower_rate": "84.95",
+   "base": 889702009,
+   "range": [
+    "-3",
+    "+3"
+   ]
   },
   "R26BK01846707": {
    "number": "R26BK01846707",
@@ -7525,7 +7825,12 @@
    "estimated": 881245455,
    "budget": 969370001,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01857027&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01857027&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01857027&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "",
+   "contract": "수의계약",
+   "method": "설계공모-일반설계공모",
+   "prearng": "비예가",
+   "lower_rate": ""
   },
   "R26BK01857228": {
    "number": "R26BK01857228",
@@ -7713,7 +8018,12 @@
    "estimated": 9500000,
    "budget": 10450000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01858313&bidPbancOrd=001",
-   "document": ""
+   "document": "",
+   "begin": "2026-11-27 09:00:00",
+   "contract": "수의계약",
+   "method": "수의시담-수의시담",
+   "prearng": "단일예가",
+   "lower_rate": ""
   },
   "R26BK01858435": {
    "number": "R26BK01858435",
@@ -7769,7 +8079,17 @@
    "estimated": 4715793000,
    "budget": 5187372300,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01858670&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01858670&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01858670&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-12-08 10:00:00",
+   "contract": "일반경쟁",
+   "method": "제한적최저가(낙찰하한율)-제한적최저가(낙찰하한율)",
+   "prearng": "복수예가",
+   "lower_rate": "80.45",
+   "base": 4574319000,
+   "range": [
+    "-3",
+    "+3"
+   ]
   },
   "R26BK01857305": {
    "number": "R26BK01857305",
@@ -8174,7 +8494,17 @@
    "estimated": 731909090,
    "budget": 805100000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863245&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01863245&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01863245&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-12-09 10:00:00",
+   "contract": "제한경쟁",
+   "method": "적격심사제-추정가격이 10억원 미만 5억원 이상인 기술용역 평가기준",
+   "prearng": "복수예가",
+   "lower_rate": "87.495",
+   "base": 805100000,
+   "range": [
+    "-2",
+    "+2"
+   ]
   },
   "R26BK01863603": {
    "number": "R26BK01863603",
@@ -8230,7 +8560,12 @@
    "estimated": 4600000,
    "budget": 5060000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864188&bidPbancOrd=000",
-   "document": ""
+   "document": "",
+   "begin": "2026-11-30 10:00:00",
+   "contract": "수의계약",
+   "method": "수의시담-수의시담",
+   "prearng": "단일예가",
+   "lower_rate": ""
   },
   "R26BK01862517": {
    "number": "R26BK01862517",
@@ -8263,7 +8598,12 @@
    "estimated": 5579458000,
    "budget": 6137403800,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862517&bidPbancOrd=001",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01862517&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01862517&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-12-08 10:00:00",
+   "contract": "일반경쟁",
+   "method": "제한적최저가(낙찰하한율)-제한적최저가(낙찰하한율)",
+   "prearng": "복수예가",
+   "lower_rate": "80.45"
   },
   "R26BK01864584": {
    "number": "R26BK01864584",
@@ -8291,7 +8631,12 @@
    "estimated": 9500000,
    "budget": 10450000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864584&bidPbancOrd=000",
-   "document": ""
+   "document": "",
+   "begin": "2026-11-30 13:00:00",
+   "contract": "수의계약",
+   "method": "수의시담-수의시담",
+   "prearng": "단일예가",
+   "lower_rate": ""
   },
   "R26BK01865724": {
    "number": "R26BK01865724",
@@ -8325,7 +8670,12 @@
    "estimated": 7648181,
    "budget": 8413000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865724&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01865724&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01865724&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-12-01 10:00:00",
+   "contract": "수의계약",
+   "method": "소액수의견적-소액수의견적(2인 이상 견적 제출)",
+   "prearng": "복수예가",
+   "lower_rate": "90"
   },
   "R26BK01866029": {
    "number": "R26BK01866029",
@@ -8359,7 +8709,12 @@
    "estimated": 11080000,
    "budget": 12188000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866029&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866029&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866029&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-12-01 12:00:00",
+   "contract": "수의계약",
+   "method": "소액수의견적-소액수의견적(2인 이상 견적 제출)",
+   "prearng": "복수예가",
+   "lower_rate": "90"
   },
   "R26BK01866062": {
    "number": "R26BK01866062",
@@ -8390,7 +8745,12 @@
    "estimated": 1015181818,
    "budget": 1116700000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866062&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866062&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866062&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-12-30 10:00:00",
+   "contract": "제한경쟁",
+   "method": "적격심사제-추정가격이 10억원 이상인 기술용역의 평가기준",
+   "prearng": "복수예가",
+   "lower_rate": "81.995"
   },
   "R26BK01866197": {
    "number": "R26BK01866197",
@@ -8418,7 +8778,12 @@
    "estimated": 19254545,
    "budget": 21180000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866197&bidPbancOrd=000",
-   "document": ""
+   "document": "",
+   "begin": "2026-12-01 10:00:00",
+   "contract": "수의계약",
+   "method": "수의시담-수의시담",
+   "prearng": "단일예가",
+   "lower_rate": ""
   },
   "R26BK01861630": {
    "number": "R26BK01861630",
@@ -8452,7 +8817,12 @@
    "estimated": 3354545,
    "budget": 3690000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861630&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01861630&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01861630&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-11-30 20:00:00",
+   "contract": "수의계약",
+   "method": "소액수의견적-소액수의견적(2인 이상 견적 제출)",
+   "prearng": "복수예가",
+   "lower_rate": "90"
   },
   "R26BK01865343": {
    "number": "R26BK01865343",
@@ -8486,7 +8856,12 @@
    "estimated": 12927273,
    "budget": 14220000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865343&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01865343&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01865343&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-12-01 14:00:00",
+   "contract": "수의계약",
+   "method": "소액수의견적-소액수의견적(2인 이상 견적 제출)",
+   "prearng": "복수예가",
+   "lower_rate": "90"
   },
   "R26BK01866137": {
    "number": "R26BK01866137",
@@ -8520,7 +8895,12 @@
    "estimated": 48050000,
    "budget": 52855000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866137&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866137&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866137&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-11-30 18:00:00",
+   "contract": "제한경쟁",
+   "method": "적격심사제-추정가격이 1억원 미만인 P.Q비대상 기술용역의 평가기준",
+   "prearng": "복수예가",
+   "lower_rate": "87.745"
   },
   "R26BK01865357": {
    "number": "R26BK01865357",
@@ -8548,7 +8928,12 @@
    "estimated": 910985838,
    "budget": 1002084422,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865357&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01865357&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01865357&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-12-07 10:00:00",
+   "contract": "일반경쟁",
+   "method": "제한적최저가(낙찰하한율)-제한적최저가(낙찰하한율)",
+   "prearng": "복수예가",
+   "lower_rate": "84.95"
   },
   "R26BK01865615": {
    "number": "R26BK01865615",
@@ -8586,7 +8971,314 @@
    "estimated": 1974440000,
    "budget": 2171884000,
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865615&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01865615&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01865615&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-12-22 00:00:00",
+   "contract": "일반경쟁",
+   "method": "적격심사제-추정가격이 10억원 이상인 P.Q대상 기술용역의 평가기준",
+   "prearng": "복수예가",
+   "lower_rate": "79.995"
+  },
+  "R26BK01864480": {
+   "number": "R26BK01864480",
+   "revision": 0,
+   "title": "창용초 교사1호동 내진보강공사 건축사(비상주) 감리용역",
+   "category": "감리·사업관리",
+   "agency": "경기도교육청 경기도수원교육지원청",
+   "kind": "등록공고",
+   "cancelled": false,
+   "relevant": true,
+   "industry": true,
+   "licenses": [
+    "건축사사무소/4817"
+   ],
+   "regions": [
+    "경기도 수원시"
+   ],
+   "region_state": "본점과 지역 표기 다름",
+   "joint": "(없음)공동수급불허",
+   "closing": "2026-12-07 10:00:00",
+   "published": "2026-11-30 18:11:33",
+   "changed": "",
+   "flags": [],
+   "exclusions": [],
+   "fingerprint": "36df7770d3cc87c4b826310d3e003320f202568558cd44fb759a980cd6cc6da9",
+   "qualification": "2026-12-06 18:00",
+   "joint_deadline": "",
+   "pq_deadline": "",
+   "estimated": 16048113,
+   "budget": 17653000,
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864480&bidPbancOrd=000",
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01864480&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-11-30 19:00:00",
+   "contract": "수의계약",
+   "method": "소액수의견적-소액수의견적(2인 이상 견적 제출)",
+   "prearng": "복수예가",
+   "lower_rate": "90"
+  },
+  "R26BK01867257": {
+   "number": "R26BK01867257",
+   "revision": 0,
+   "title": "밀양여고 본관동 및 생활관 내진보강 마감설계용역 수의계약 안내공고",
+   "category": "건축설계",
+   "agency": "경상남도교육청 경상남도밀양교육지원청",
+   "kind": "등록공고",
+   "cancelled": false,
+   "relevant": true,
+   "industry": true,
+   "licenses": [
+    "건축사사무소/4817"
+   ],
+   "regions": [
+    "경상남도 밀양시"
+   ],
+   "region_state": "본점과 지역 표기 다름",
+   "joint": "(없음)공동수급불허",
+   "closing": "2026-12-04 10:00:00",
+   "published": "2026-11-30 19:00:41",
+   "changed": "",
+   "flags": [],
+   "exclusions": [],
+   "fingerprint": "3732eb7d0e511c9c07b74544df53ad3b16dddbc5b6ca28bff8bac93f82cae315",
+   "qualification": "2026-12-03 18:00",
+   "joint_deadline": "",
+   "pq_deadline": "",
+   "estimated": 15917272,
+   "budget": 17509000,
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867257&bidPbancOrd=000",
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867257&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-12-01 10:00:00",
+   "contract": "수의계약",
+   "method": "소액수의견적-소액수의견적(2인 이상 견적 제출)",
+   "prearng": "복수예가",
+   "lower_rate": "90"
+  },
+  "R26BK01867339": {
+   "number": "R26BK01867339",
+   "revision": 0,
+   "title": "여수로 섬-잇 트레일 조성사업 건축기획용역",
+   "category": "건축기획",
+   "agency": "전남광주통합특별시 여수시",
+   "kind": "등록공고",
+   "cancelled": false,
+   "relevant": true,
+   "industry": true,
+   "licenses": [
+    "건축사사무소/4817"
+   ],
+   "regions": [
+    "전남광주통합특별시 여수시"
+   ],
+   "region_state": "지역 표기 확인",
+   "joint": "(없음)공동수급불허",
+   "closing": "2026-12-04 12:00:00",
+   "published": "2026-11-30 19:47:03",
+   "changed": "",
+   "flags": [],
+   "exclusions": [],
+   "fingerprint": "61c69954c133aadbc9ddf1e647cf2a9533b05c5bd411ce1c6a241053333c246e",
+   "qualification": "2026-12-03 18:00",
+   "joint_deadline": "",
+   "pq_deadline": "",
+   "estimated": 41475455,
+   "budget": 45623000,
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867339&bidPbancOrd=000",
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867339&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=05",
+   "begin": "2026-12-01 09:00:00",
+   "contract": "수의계약",
+   "method": "소액수의견적-소액수의견적(2인 이상 견적 제출)",
+   "prearng": "복수예가",
+   "lower_rate": "88"
+  },
+  "R26BK01867300": {
+   "number": "R26BK01867300",
+   "revision": 0,
+   "title": "주석초등학교 석면해체 감리용역 수의계약 안내공고",
+   "category": "해체",
+   "agency": "경상남도교육청 경상남도김해교육지원청",
+   "kind": "등록공고",
+   "cancelled": false,
+   "relevant": true,
+   "industry": false,
+   "licenses": [
+    "석면해체작업감리인/7472"
+   ],
+   "regions": [
+    "경상남도 김해시"
+   ],
+   "region_state": "본점과 지역 표기 다름",
+   "joint": "(없음)공동수급불허",
+   "closing": "2026-12-08 15:00:00",
+   "published": "2026-11-30 19:16:03",
+   "changed": "",
+   "flags": [
+    "추가·대체 면허 및 분담 여부 확인"
+   ],
+   "exclusions": [],
+   "fingerprint": "602098ae2cd596943eb414675e926c9dc60fe7c41cad85240e7cb2eaf5df9c4e",
+   "qualification": "2026-12-07 18:00",
+   "joint_deadline": "",
+   "pq_deadline": "",
+   "estimated": 18272727,
+   "budget": 20100000,
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867300&bidPbancOrd=000",
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867300&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-12-01 15:00:00",
+   "contract": "수의계약",
+   "method": "소액수의견적-소액수의견적(2인 이상 견적 제출)",
+   "prearng": "복수예가",
+   "lower_rate": "90"
+  },
+  "R26BK01867323": {
+   "number": "R26BK01867323",
+   "revision": 0,
+   "title": "김해삼성초등학교 석면해체 감리용역 수의계약 안내공고",
+   "category": "해체",
+   "agency": "경상남도교육청 경상남도김해교육지원청",
+   "kind": "등록공고",
+   "cancelled": false,
+   "relevant": true,
+   "industry": false,
+   "licenses": [
+    "석면해체작업감리인/7472"
+   ],
+   "regions": [
+    "경상남도 김해시"
+   ],
+   "region_state": "본점과 지역 표기 다름",
+   "joint": "(없음)공동수급불허",
+   "closing": "2026-12-08 15:00:00",
+   "published": "2026-11-30 19:24:45",
+   "changed": "",
+   "flags": [
+    "추가·대체 면허 및 분담 여부 확인"
+   ],
+   "exclusions": [],
+   "fingerprint": "bc558834165cd5b0c7fab7f01905a0b6c2180c4bf892be8b52203aff956db3cb",
+   "qualification": "2026-12-07 18:00",
+   "joint_deadline": "",
+   "pq_deadline": "",
+   "estimated": 13704545,
+   "budget": 15075000,
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867323&bidPbancOrd=000",
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867323&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-12-01 15:00:00",
+   "contract": "수의계약",
+   "method": "소액수의견적-소액수의견적(2인 이상 견적 제출)",
+   "prearng": "복수예가",
+   "lower_rate": "90"
+  },
+  "R26BK01867345": {
+   "number": "R26BK01867345",
+   "revision": 0,
+   "title": "어방초등학교 석면해체 감리용역 수의계약 안내공고",
+   "category": "해체",
+   "agency": "경상남도교육청 경상남도김해교육지원청",
+   "kind": "등록공고",
+   "cancelled": false,
+   "relevant": true,
+   "industry": false,
+   "licenses": [
+    "석면해체작업감리인/7472"
+   ],
+   "regions": [
+    "경상남도 김해시"
+   ],
+   "region_state": "본점과 지역 표기 다름",
+   "joint": "(없음)공동수급불허",
+   "closing": "2026-12-08 15:00:00",
+   "published": "2026-11-30 19:31:32",
+   "changed": "",
+   "flags": [
+    "추가·대체 면허 및 분담 여부 확인"
+   ],
+   "exclusions": [],
+   "fingerprint": "781319b481d3a5902095322c11e7704d3dfedf28fcf02a43c975d7dff463092d",
+   "qualification": "2026-12-07 18:00",
+   "joint_deadline": "",
+   "pq_deadline": "",
+   "estimated": 4433636,
+   "budget": 4877000,
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867345&bidPbancOrd=000",
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867345&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-12-01 15:00:00",
+   "contract": "수의계약",
+   "method": "소액수의견적-소액수의견적(2인 이상 견적 제출)",
+   "prearng": "복수예가",
+   "lower_rate": "90"
+  },
+  "R26BK01867365": {
+   "number": "R26BK01867365",
+   "revision": 0,
+   "title": "진영대창초등학교 별관동 석면해체 감리용역 수의계약 안내공고",
+   "category": "해체",
+   "agency": "경상남도교육청 경상남도김해교육지원청",
+   "kind": "등록공고",
+   "cancelled": false,
+   "relevant": true,
+   "industry": false,
+   "licenses": [
+    "석면해체작업감리인/7472"
+   ],
+   "regions": [
+    "경상남도 김해시"
+   ],
+   "region_state": "본점과 지역 표기 다름",
+   "joint": "(없음)공동수급불허",
+   "closing": "2026-12-08 15:00:00",
+   "published": "2026-11-30 19:39:19",
+   "changed": "",
+   "flags": [
+    "추가·대체 면허 및 분담 여부 확인"
+   ],
+   "exclusions": [],
+   "fingerprint": "7004397f6508c039a17dbc412f4c24dd6ae70ad3dcc8f151c57365b58e5346e9",
+   "qualification": "2026-12-07 18:00",
+   "joint_deadline": "",
+   "pq_deadline": "",
+   "estimated": 5621818,
+   "budget": 6184000,
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867365&bidPbancOrd=000",
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867365&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-12-01 15:00:00",
+   "contract": "수의계약",
+   "method": "소액수의견적-소액수의견적(2인 이상 견적 제출)",
+   "prearng": "복수예가",
+   "lower_rate": "90"
+  },
+  "R26BK01867638": {
+   "number": "R26BK01867638",
+   "revision": 0,
+   "title": "영동 청소년 꿈둥지 조성사업 설계공모",
+   "category": "설계공모",
+   "agency": "충청북도 영동군",
+   "kind": "등록공고",
+   "cancelled": false,
+   "relevant": true,
+   "industry": false,
+   "licenses": [],
+   "regions": [],
+   "region_state": "API 지역 목록 없음",
+   "joint": "(수기)공동이행",
+   "closing": "",
+   "published": "2026-11-30 22:41:12",
+   "changed": "",
+   "flags": [
+    "공고문에서 참가등록 마감 확인"
+   ],
+   "exclusions": [],
+   "fingerprint": "07121d84eb01d4e5bba93390be9fe380509dfe63a261a426727a1db6b4e2031f",
+   "qualification": "",
+   "joint_deadline": "",
+   "pq_deadline": "",
+   "estimated": 146496364,
+   "budget": 161146000,
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867638&bidPbancOrd=000",
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867638&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "",
+   "contract": "수의계약",
+   "method": "설계공모-제안설계공모",
+   "prearng": "비예가",
+   "lower_rate": ""
   }
  }
 }
