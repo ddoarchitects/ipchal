@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:49+09:00",
+ "updated": "2026-12-09T07:43+09:00",
  "error": "",
  "office": "부산광역시",
  "exclude_words": [
@@ -8,139 +8,6 @@
   "외부연구진"
  ],
  "items": [
-  {
-   "number": "R26BK01858351",
-   "revision": 0,
-   "title": "2026년 공공건축물 리뉴얼 지원 및 관리",
-   "group": "기타",
-   "category": "기타 건축사 업무",
-   "agency": "국토교통부",
-   "kind": "등록공고",
-   "region": "전국",
-   "regions": [],
-   "licenses": [
-    "건축사사무소/4817",
-    "학술.연구용역/1169"
-   ],
-   "architect": true,
-   "closing": "2026-12-08 10:00:00",
-   "published": "2026-11-26 13:20:56",
-   "estimated": 218181818,
-   "budget": 242134000,
-   "notes": [
-    "추가·대체 면허 및 분담 여부 확인"
-   ],
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01858351&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01858351&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
-   "begin": "2026-12-04 10:00:00",
-   "contract": "제한경쟁",
-   "method": "협상에의한계약-협상에 의한 낙찰자 결정",
-   "lower_rate": "",
-   "price_race": false,
-   "base": null,
-   "range": null,
-   "recommend": null,
-   "first_seen": "2026-11-30"
-  },
-  {
-   "number": "R26BK01858549",
-   "revision": 1,
-   "title": "[일반용역,37번]질병관리청 본청 청사 증축사업 건축기획업무 용역",
-   "group": "설계",
-   "category": "건축기획",
-   "agency": "질병관리청",
-   "kind": "변경공고",
-   "region": "전국",
-   "regions": [],
-   "licenses": [
-    "건축사사무소/4817"
-   ],
-   "architect": true,
-   "closing": "2026-12-08 10:00:00",
-   "published": "2026-11-26 14:11:16",
-   "estimated": 55909091,
-   "budget": 61500000,
-   "notes": [],
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01858549&bidPbancOrd=001",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01858549&bidPbancOrd=001&fileType=&fileSeq=4&prcmBsneSeCd=03",
-   "begin": "2026-11-27 10:00:00",
-   "contract": "제한경쟁",
-   "method": "협상에의한계약-협상에 의한 낙찰자 결정",
-   "lower_rate": "",
-   "price_race": false,
-   "base": null,
-   "range": null,
-   "recommend": null,
-   "first_seen": "2026-11-30"
-  },
-  {
-   "number": "R26BK01865287",
-   "revision": 0,
-   "title": "태화(오성)탄광 수질정화시설 전면책임감리용역",
-   "group": "감리",
-   "category": "기타 건축사 업무",
-   "agency": "한국광해광업공단",
-   "kind": "등록공고",
-   "region": "전국",
-   "regions": [],
-   "licenses": [
-    "감리업(전문감리)/1109",
-    "감리업(종합감리)/1108",
-    "건축사사무소/4817",
-    "일반소방공사감리업(기계)/1493",
-    "일반소방공사감리업(전기)/1494",
-    "전문광해방지사업(광해방지사업의감리)/4674",
-    "전문소방공사감리업/1492"
-   ],
-   "architect": true,
-   "closing": "2026-12-08 10:00:00",
-   "published": "2026-11-30 13:46:26",
-   "estimated": 1300526364,
-   "budget": 1430579000,
-   "notes": [
-    "추가·대체 면허 및 분담 여부 확인"
-   ],
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865287&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01865287&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03",
-   "begin": "2026-12-04 10:00:00",
-   "contract": "일반경쟁",
-   "method": "적격심사제-관리규정외 수기심사(총점입력)",
-   "lower_rate": "81.995",
-   "price_race": true,
-   "base": null,
-   "range": null,
-   "recommend": null,
-   "first_seen": "2026-11-30"
-  },
-  {
-   "number": "R26BK01856511",
-   "revision": 0,
-   "title": "건축기획 업무 혁신을 위한 디지털 기술 활용방안 수립",
-   "group": "설계",
-   "category": "건축기획",
-   "agency": "서울특별시",
-   "kind": "등록공고",
-   "region": "전국",
-   "regions": [],
-   "licenses": [],
-   "architect": false,
-   "closing": "2026-12-08 16:00:00",
-   "published": "2026-11-25 17:58:11",
-   "estimated": 60000000,
-   "budget": 66000000,
-   "notes": [],
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01856511&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01856511&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
-   "begin": "2026-12-04 10:00:00",
-   "contract": "제한경쟁",
-   "method": "협상에의한계약-협상에 의한 낙찰자 결정(SW사업)",
-   "lower_rate": "",
-   "price_race": false,
-   "base": null,
-   "range": null,
-   "recommend": null,
-   "first_seen": "2026-11-30"
-  },
   {
    "number": "R26BK01861389",
    "revision": 0,
@@ -184,6 +51,35 @@
     "cases": 26
    },
    "first_seen": "2026-11-30"
+  },
+  {
+   "number": "R26BK01887262",
+   "revision": 0,
+   "title": "약사초 학교공간혁신 다담프로젝트 공사 감리용역(계속비)",
+   "group": "감리",
+   "category": "감리·사업관리",
+   "agency": "울산광역시교육청 울산광역시강북교육지원청",
+   "kind": "등록공고",
+   "region": "전국",
+   "regions": [],
+   "licenses": [],
+   "architect": false,
+   "closing": "2026-12-09 10:00:00",
+   "published": "2026-12-08 14:03:07",
+   "estimated": 4818182,
+   "budget": 5300000,
+   "notes": [],
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01887262&bidPbancOrd=000",
+   "document": "",
+   "begin": "2026-12-08 14:10:00",
+   "contract": "수의계약",
+   "method": "수의시담-수의시담",
+   "lower_rate": "",
+   "price_race": false,
+   "base": null,
+   "range": null,
+   "recommend": null,
+   "first_seen": "2026-12-09"
   },
   {
    "number": "R26BK01865357",
@@ -259,13 +155,13 @@
     "+3"
    ],
    "recommend": {
-    "amount": 185954224,
-    "rate": 86.678,
-    "safe_amount": 188341110,
-    "safe_rate": 87.791,
-    "assess": 99.923,
-    "basis": "부산광역시 건설본부 과거 15건 사정률 중앙값 99.923% × 하한율 86.745%",
-    "cases": 15
+    "amount": 185938126,
+    "rate": 86.671,
+    "safe_amount": 188228242,
+    "safe_rate": 87.738,
+    "assess": 99.914,
+    "basis": "부산광역시 건설본부 과거 16건 사정률 중앙값 99.914% × 하한율 86.745%",
+    "cases": 16
    },
    "first_seen": "2026-12-05"
   },
@@ -303,13 +199,13 @@
     "+3"
    ],
    "recommend": {
-    "amount": 8026283,
+    "amount": 8026351,
     "rate": 89.971,
-    "safe_amount": 8071007,
-    "safe_rate": 90.472,
-    "assess": 99.967,
-    "basis": "부산광역시교육청 부산광역시북부교육지원청 과거 45건 사정률 중앙값 99.967% × 하한율 90%",
-    "cases": 45
+    "safe_amount": 8069995,
+    "safe_rate": 90.461,
+    "assess": 99.968,
+    "basis": "부산광역시교육청 부산광역시북부교육지원청 과거 46건 사정률 중앙값 99.968% × 하한율 90%",
+    "cases": 46
    },
    "first_seen": "2026-12-05"
   },
@@ -343,13 +239,13 @@
     "+3"
    ],
    "recommend": {
-    "amount": 90166001,
-    "rate": 87.574,
-    "safe_amount": 91378656,
-    "safe_rate": 88.752,
-    "assess": 99.516,
-    "basis": "충청남도 서산시 과거 59건 사정률 중앙값 99.516% × 하한율 88%",
-    "cases": 59
+    "amount": 90180951,
+    "rate": 87.588,
+    "safe_amount": 91379734,
+    "safe_rate": 88.753,
+    "assess": 99.532,
+    "basis": "충청남도 서산시 과거 58건 사정률 중앙값 99.532% × 하한율 88%",
+    "cases": 58
    },
    "first_seen": "2026-12-05"
   },
@@ -500,15 +396,90 @@
     "+3"
    ],
    "recommend": {
-    "amount": 153204921,
-    "rate": 84.537,
-    "safe_amount": 154656306,
-    "safe_rate": 85.338,
-    "assess": 99.513,
-    "basis": "전남광주통합특별시 진도군 과거 27건 사정률 중앙값 99.513% × 하한율 84.95%",
-    "cases": 27
+    "amount": 152921030,
+    "rate": 84.38,
+    "safe_amount": 154767984,
+    "safe_rate": 85.399,
+    "assess": 99.329,
+    "basis": "전남광주통합특별시 진도군 과거 25건 사정률 중앙값 99.329% × 하한율 84.95%",
+    "cases": 25
    },
    "first_seen": "2026-12-02"
+  },
+  {
+   "number": "R26BK01882887",
+   "revision": 0,
+   "title": "가평군 노인회관 건립사업 건축공사 상주감리용역(긴급)",
+   "group": "감리",
+   "category": "감리·사업관리",
+   "agency": "경기도 가평군",
+   "kind": "등록공고",
+   "region": "전국",
+   "regions": [],
+   "licenses": [
+    "건축사사무소/4817"
+   ],
+   "architect": true,
+   "closing": "2026-12-14 10:00:00",
+   "published": "2026-12-08 16:55:09",
+   "estimated": 409490909,
+   "budget": 450440000,
+   "notes": [],
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882887&bidPbancOrd=000",
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01882887&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05",
+   "begin": "2026-12-08 18:00:00",
+   "contract": "일반경쟁",
+   "method": "적격심사제-추정가격이 5억원 미만 2억원 이상인 P.Q비대상 기술용역의 평가기준",
+   "lower_rate": "86.745",
+   "price_race": true,
+   "base": null,
+   "range": null,
+   "recommend": null,
+   "first_seen": "2026-12-09"
+  },
+  {
+   "number": "R26BK01887864",
+   "revision": 0,
+   "title": "부산영상예술고 등 2교(장림여중) 급식실바닥보수 및 기타공사 감리용역(계속비)",
+   "group": "감리",
+   "category": "기타 건축사 업무",
+   "agency": "부산광역시교육청 부산광역시서부교육지원청",
+   "kind": "등록공고",
+   "region": "부산",
+   "regions": [
+    "부산광역시"
+   ],
+   "licenses": [
+    "건축사사무소/4817"
+   ],
+   "architect": true,
+   "closing": "2026-12-14 10:00:00",
+   "published": "2026-12-08 13:23:11",
+   "estimated": 4220000,
+   "budget": 4642000,
+   "notes": [],
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01887864&bidPbancOrd=000",
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01887864&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "2026-12-08 16:00:00",
+   "contract": "수의계약",
+   "method": "소액수의견적-소액수의견적(2인 이상 견적 제출)",
+   "lower_rate": "90",
+   "price_race": true,
+   "base": 4642000,
+   "range": [
+    "-3",
+    "+3"
+   ],
+   "recommend": {
+    "amount": 4167139,
+    "rate": 89.77,
+    "safe_amount": 4212452,
+    "safe_rate": 90.746,
+    "assess": 99.745,
+    "basis": "부산광역시교육청 부산광역시서부교육지원청 과거 37건 사정률 중앙값 99.745% × 하한율 90%",
+    "cases": 37
+   },
+   "first_seen": "2026-12-09"
   },
   {
    "number": "R26BK01878325",
@@ -569,13 +540,13 @@
     "+3"
    ],
    "recommend": {
-    "amount": 3673481805,
-    "rate": 80.307,
-    "safe_amount": 3707991745,
-    "safe_rate": 81.061,
-    "assess": 99.822,
-    "basis": "예가 ±3% 용역 과거 15203건 사정률 중앙값 99.822% × 하한율 80.45%",
-    "cases": 15203
+    "amount": 3673691568,
+    "rate": 80.311,
+    "safe_amount": 3708100306,
+    "safe_rate": 81.063,
+    "assess": 99.828,
+    "basis": "예가 ±3% 용역 과거 15692건 사정률 중앙값 99.828% × 하한율 80.45%",
+    "cases": 15692
    },
    "first_seen": "2026-11-30"
   },
@@ -613,6 +584,41 @@
    "range": null,
    "recommend": null,
    "first_seen": "2026-12-04"
+  },
+  {
+   "number": "R26BK01887238",
+   "revision": 1,
+   "title": "[긴급] 건식화재 소화시험장 건립 사업 건축·전기 감리 용역",
+   "group": "감리",
+   "category": "기타 건축사 업무",
+   "agency": "호서대학교 산학협력단",
+   "kind": "변경공고",
+   "region": "전국",
+   "regions": [],
+   "licenses": [
+    "감리업(전문감리)/1109",
+    "감리업(종합감리)/1108",
+    "건축사사무소/4817"
+   ],
+   "architect": true,
+   "closing": "2026-12-15 10:00:00",
+   "published": "2026-12-08 17:27:29",
+   "estimated": 54545455,
+   "budget": 60000000,
+   "notes": [
+    "추가·대체 면허 및 분담 여부 확인"
+   ],
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01887238&bidPbancOrd=001",
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01887238&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=03",
+   "begin": "2026-12-08 18:00:00",
+   "contract": "일반경쟁",
+   "method": "최저가낙찰제-최저가낙찰자",
+   "lower_rate": "",
+   "price_race": false,
+   "base": null,
+   "range": null,
+   "recommend": null,
+   "first_seen": "2026-12-09"
   },
   {
    "number": "R26BK01881908",
@@ -761,13 +767,13 @@
     "+3"
    ],
    "recommend": {
-    "amount": 333863420,
-    "rate": 84.947,
-    "safe_amount": 336192437,
-    "safe_rate": 85.539,
-    "assess": 99.996,
-    "basis": "경기도 부천시 과거 32건 사정률 중앙값 99.996% × 하한율 84.95%",
-    "cases": 32
+    "amount": 333716515,
+    "rate": 84.909,
+    "safe_amount": 336174041,
+    "safe_rate": 85.535,
+    "assess": 99.952,
+    "basis": "경기도 부천시 과거 33건 사정률 중앙값 99.952% × 하한율 84.95%",
+    "cases": 33
    },
    "first_seen": "2026-12-04"
   },
@@ -854,13 +860,13 @@
     "+2"
    ],
    "recommend": {
-    "amount": 398963094,
-    "rate": 88.798,
-    "safe_amount": 401185199,
-    "safe_rate": 89.292,
-    "assess": 100.059,
-    "basis": "인천국제공항공사 과거 32건 사정률 중앙값 100.059% × 하한율 88.745%",
-    "cases": 32
+    "amount": 398986818,
+    "rate": 88.803,
+    "safe_amount": 401230055,
+    "safe_rate": 89.302,
+    "assess": 100.065,
+    "basis": "인천국제공항공사 과거 31건 사정률 중앙값 100.065% × 하한율 88.745%",
+    "cases": 31
    },
    "first_seen": "2026-11-30"
   },
@@ -930,13 +936,13 @@
     "+3"
    ],
    "recommend": {
-    "amount": 3184634606,
-    "rate": 80.223,
-    "safe_amount": 3212808379,
-    "safe_rate": 80.933,
-    "assess": 99.718,
-    "basis": "경기도 광주시 과거 67건 사정률 중앙값 99.718% × 하한율 80.45%",
-    "cases": 67
+    "amount": 3184257755,
+    "rate": 80.213,
+    "safe_amount": 3212542028,
+    "safe_rate": 80.926,
+    "assess": 99.706,
+    "basis": "경기도 광주시 과거 68건 사정률 중앙값 99.706% × 하한율 80.45%",
+    "cases": 68
    },
    "first_seen": "2026-12-08"
   },
@@ -1125,104 +1131,6 @@
    "range": null,
    "recommend": null,
    "first_seen": "2026-12-04"
-  },
-  {
-   "number": "R26BK01850826",
-   "revision": 0,
-   "title": "[설계공모] (가칭)제주특수교육연구원 신축공사 설계용역",
-   "group": "설계",
-   "category": "설계공모",
-   "agency": "제주특별자치도교육청",
-   "kind": "등록공고",
-   "region": "전국",
-   "regions": [],
-   "licenses": [],
-   "architect": false,
-   "closing": "",
-   "published": "2026-11-24 09:52:20",
-   "estimated": 661462727,
-   "budget": 727609000,
-   "notes": [
-    "공고문에서 참가등록 마감 확인"
-   ],
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01850826&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01850826&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
-   "begin": "",
-   "contract": "수의계약",
-   "method": "설계공모-일반설계공모",
-   "lower_rate": "",
-   "price_race": false,
-   "base": null,
-   "range": null,
-   "recommend": null,
-   "first_seen": "2026-11-30"
-  },
-  {
-   "number": "R26BK01851256",
-   "revision": 0,
-   "title": "국립국악원 서산분원 건립사업 설계용역",
-   "group": "설계",
-   "category": "기타 건축사 업무",
-   "agency": "문화체육관광부 국립국악원",
-   "kind": "재공고",
-   "region": "전국",
-   "regions": [],
-   "licenses": [
-    "건축사사무소/4817",
-    "기술사사무소(정보통신)/1320",
-    "엔지니어링사업(정보통신)/3572",
-    "전문소방시설설계업/1489"
-   ],
-   "architect": true,
-   "closing": "",
-   "published": "2026-11-24 11:22:06",
-   "estimated": 1079170000,
-   "budget": 1187087000,
-   "notes": [
-    "추가·대체 면허 및 분담 여부 확인"
-   ],
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01851256&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01851256&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05",
-   "begin": "",
-   "contract": "수의계약",
-   "method": "설계공모-제안설계공모",
-   "lower_rate": "",
-   "price_race": false,
-   "base": null,
-   "range": null,
-   "recommend": null,
-   "first_seen": "2026-11-30"
-  },
-  {
-   "number": "R26BK01852808",
-   "revision": 0,
-   "title": "둔내면 도시재생사업 철기히스토리움 건립사업 설계공모(제안공모)",
-   "group": "설계",
-   "category": "설계공모",
-   "agency": "강원특별자치도 횡성군",
-   "kind": "등록공고",
-   "region": "전국",
-   "regions": [],
-   "licenses": [],
-   "architect": false,
-   "closing": "",
-   "published": "2026-11-24 16:04:09",
-   "estimated": 310805455,
-   "budget": 341886000,
-   "notes": [
-    "공고문에서 참가등록 마감 확인"
-   ],
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01852808&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01852808&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
-   "begin": "",
-   "contract": "수의계약",
-   "method": "설계공모-제안설계공모",
-   "lower_rate": "",
-   "price_race": false,
-   "base": null,
-   "range": null,
-   "recommend": null,
-   "first_seen": "2026-11-30"
   },
   {
    "number": "R26BK01855418",
@@ -1894,6 +1802,106 @@
    "range": null,
    "recommend": null,
    "first_seen": "2026-12-08"
+  },
+  {
+   "number": "R26BK01886394",
+   "revision": 0,
+   "title": "경남 경찰특공대 훈련시설 증축사업 기본 및 실시설계용역",
+   "group": "설계",
+   "category": "건축설계",
+   "agency": "경찰청 경상남도경찰청",
+   "kind": "등록공고",
+   "region": "전국",
+   "regions": [],
+   "licenses": [
+    "건축사사무소/4817",
+    "기술사사무소(정보통신)/1320",
+    "설계업(전문설계1종)/1106",
+    "엔지니어링사업(정보통신)/3572",
+    "일반소방시설설계업(기계)/1490",
+    "일반소방시설설계업(전기)/1491"
+   ],
+   "architect": true,
+   "closing": "",
+   "published": "2026-12-08 09:08:28",
+   "estimated": 270231818,
+   "budget": 297255000,
+   "notes": [
+    "추가·대체 면허 및 분담 여부 확인"
+   ],
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01886394&bidPbancOrd=000",
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01886394&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "",
+   "contract": "수의계약",
+   "method": "설계공모-제안설계공모",
+   "lower_rate": "",
+   "price_race": false,
+   "base": null,
+   "range": null,
+   "recommend": null,
+   "first_seen": "2026-12-09"
+  },
+  {
+   "number": "R26BK01888061",
+   "revision": 0,
+   "title": "광덕면 기초생활거점조성사업 건축설계용역(간이공모)",
+   "group": "설계",
+   "category": "설계공모",
+   "agency": "한국농어촌공사 충남지역본부",
+   "kind": "등록공고",
+   "region": "전국",
+   "regions": [],
+   "licenses": [],
+   "architect": false,
+   "closing": "",
+   "published": "2026-12-08 15:29:11",
+   "estimated": 117590909,
+   "budget": 129350000,
+   "notes": [
+    "공고문에서 참가등록 마감 확인"
+   ],
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01888061&bidPbancOrd=000",
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01888061&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "",
+   "contract": "수의계약",
+   "method": "설계공모-간이설계공모",
+   "lower_rate": "",
+   "price_race": false,
+   "base": null,
+   "range": null,
+   "recommend": null,
+   "first_seen": "2026-12-09"
+  },
+  {
+   "number": "R26BK01889665",
+   "revision": 0,
+   "title": "맛뜰무안 먹거리 통합플랫폼 구축사업 건축 설계공모 공고",
+   "group": "설계",
+   "category": "설계공모",
+   "agency": "전남광주통합특별시 무안군",
+   "kind": "등록공고",
+   "region": "전국",
+   "regions": [],
+   "licenses": [],
+   "architect": false,
+   "closing": "",
+   "published": "2026-12-08 18:37:23",
+   "estimated": 270502727,
+   "budget": 297553000,
+   "notes": [
+    "공고문에서 참가등록 마감 확인"
+   ],
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01889665&bidPbancOrd=000",
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889665&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "",
+   "contract": "수의계약",
+   "method": "설계공모-일반설계공모",
+   "lower_rate": "",
+   "price_race": false,
+   "base": null,
+   "range": null,
+   "recommend": null,
+   "first_seen": "2026-12-09"
   }
  ]
 }
