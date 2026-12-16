@@ -9,6 +9,7 @@
 import json
 import os
 from pathlib import Path
+from time import sleep
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
@@ -16,13 +17,26 @@ from urllib.request import Request, urlopen
 TOKEN_URL = "https://kauth.kakao.com/oauth/token"
 SEND_URL = "https://kapi.kakao.com/v2/api/talk/memo/default/send"
 TEXT_LIMIT = 200  # 카카오 텍스트 템플릿 글자 수 한도
+# GitHub 서버에서 카카오 접속이 가끔 실패해(2026-12-14·15) 간격을 늘려 가며 다시 시도한다.
+RETRY_WAITS = (5, 15, 30)
 
 
 class KakaoError(Exception):
     """토큰 값이 들어가지 않은 오류 메시지."""
 
 
-def _post(url, data, token=None):
+def _post(url, data, token=None, waits=RETRY_WAITS):
+    for attempt in range(len(waits) + 1):
+        try:
+            return _post_once(url, data, token)
+        except KakaoError as failure:
+            if not getattr(failure, "retry", False) or attempt == len(waits):
+                raise
+            print(f"카카오 접속 재시도 {attempt + 1}/{len(waits)} ({waits[attempt]}초 후): {failure}", flush=True)
+            sleep(waits[attempt])
+
+
+def _post_once(url, data, token=None):
     headers = {"Content-Type": "application/x-www-form-urlencoded;charset=utf-8"}
     if token:
         headers["Authorization"] = f"Bearer {token}"
@@ -37,8 +51,12 @@ def _post(url, data, token=None):
         except ValueError:
             code = ""
         raise KakaoError(f"카카오 API 오류 (HTTP {error.code} {code})".strip()) from None
-    except (URLError, TimeoutError, OSError):
-        raise KakaoError("카카오 서버에 접속하지 못했습니다.") from None
+    except (URLError, TimeoutError, OSError) as error:
+        # 원인 이름만 붙인다 (주소·토큰은 넣지 않는다).
+        reason = getattr(error, "reason", error)
+        failure = KakaoError(f"카카오 서버에 접속하지 못했습니다. ({type(reason).__name__})")
+        failure.retry = True
+        raise failure from None
 
 
 def token_request(rest_key, secret="", **fields):

@@ -163,5 +163,22 @@ class CurlRetryTests(unittest.TestCase):
         self.assertEqual(run.call_count, 5)
 
 
+class KakaoRetryTests(unittest.TestCase):
+    def test_retries_connection_error_only(self):
+        import kakao
+        from urllib.error import URLError
+        calls = []
+
+        def flaky(request, timeout):
+            calls.append(1)
+            raise URLError(TimeoutError("timed out"))
+
+        with patch.object(kakao, "urlopen", flaky), patch.object(kakao, "sleep") as wait:
+            with self.assertRaisesRegex(kakao.KakaoError, "접속하지 못했습니다. \\(TimeoutError\\)"):
+                kakao._post("https://example", {"a": 1})
+        self.assertEqual(len(calls), 4)
+        self.assertEqual([c.args[0] for c in wait.call_args_list], [5, 15, 30])
+
+
 if __name__ == "__main__":
     unittest.main()
