@@ -127,8 +127,13 @@ def decode_page(raw):
     raise ServiceError("조달청 API 응답 형식을 확인할 수 없습니다.")
 
 
-def curl_get(url, attempts=3):
+# 조달청 서버가 잠깐 빈 응답(curl 52)을 주고 끊는 일이 있어 간격을 늘려 가며 다시 시도한다 (2026-12-16).
+RETRY_WAITS = (5, 15, 30, 60)
+
+
+def curl_get(url, waits=RETRY_WAITS):
     """GitHub 서버에서는 파이썬 SSL 접속이 조달청에서 시간 초과되어 curl을 쓴다 (2026-11-30 확인)."""
+    attempts = len(waits) + 1
     for attempt in range(attempts):
         done = subprocess.run(
             ["curl", "-sS", "--max-time", "40", "-H", "Accept: application/json", "-w", "\n%{http_code}", url],
@@ -148,7 +153,8 @@ def curl_get(url, attempts=3):
             # curl 오류문에는 주소가 들어가지 않는다 (예: "curl: (28) Operation timed out").
             message = done.stderr.decode("utf-8", "replace").strip().splitlines()[-1:] or ["알 수 없음"]
             raise ServiceError(f"조달청 API에 접속하지 못했습니다. ({message[0][:120]})")
-        sleep(3)
+        print(f"조달청 API 접속 재시도 {attempt + 1}/{attempts - 1} ({waits[attempt]}초 후)", flush=True)
+        sleep(waits[attempt])
 
 
 class PublicBids:

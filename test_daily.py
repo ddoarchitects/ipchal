@@ -140,5 +140,28 @@ class DailyTests(unittest.TestCase):
                 self.assertNotIn("secret-x", text)
 
 
+class CurlRetryTests(unittest.TestCase):
+    def test_retries_after_empty_reply(self):
+        import subprocess
+        import narajangteo
+        empty = subprocess.CompletedProcess([], 52, b"", b"curl: (52) Empty reply from server")
+        good = subprocess.CompletedProcess([], 0, b'{"ok": 1}\n200', b"")
+        with patch.object(narajangteo.subprocess, "run", side_effect=[empty, empty, good]) as run, \
+                patch.object(narajangteo, "sleep") as wait:
+            self.assertEqual(narajangteo.curl_get("https://example"), b'{"ok": 1}')
+        self.assertEqual(run.call_count, 3)
+        self.assertEqual([c.args[0] for c in wait.call_args_list], [5, 15])
+
+    def test_gives_up_after_all_waits(self):
+        import subprocess
+        import narajangteo
+        empty = subprocess.CompletedProcess([], 52, b"", b"curl: (52) Empty reply from server")
+        with patch.object(narajangteo.subprocess, "run", return_value=empty) as run, \
+                patch.object(narajangteo, "sleep"):
+            with self.assertRaisesRegex(narajangteo.ServiceError, "Empty reply"):
+                narajangteo.curl_get("https://example")
+        self.assertEqual(run.call_count, 5)
+
+
 if __name__ == "__main__":
     unittest.main()
