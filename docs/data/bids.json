@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T07:20+09:00",
- "error": "",
+ "updated": "2026-12-19T07:18+09:00",
+ "error": "조달청 API에 접속하지 못했습니다. (curl: (28) Connection timed out after 40002 milliseconds)",
  "office": "부산광역시",
  "exclude_words": [
   "건설사업관리",
@@ -45,13 +45,13 @@
     "+3"
    ],
    "recommend": {
-    "amount": 21962798,
+    "amount": 21962864,
     "rate": 87.851,
-    "safe_amount": 22169070,
-    "safe_rate": 88.676,
+    "safe_amount": 22169220,
+    "safe_rate": 88.677,
     "assess": 99.831,
-    "basis": "예가 ±3% 용역 과거 18464건 사정률 중앙값 99.831% × 하한율 88%",
-    "cases": 18464
+    "basis": "예가 ±3% 용역 과거 18245건 사정률 중앙값 99.831% × 하한율 88%",
+    "cases": 18245
    },
    "first_seen": "2026-12-12"
   },
@@ -327,11 +327,11 @@
    "recommend": {
     "amount": 12968321,
     "rate": 87.98,
-    "safe_amount": 13051693,
-    "safe_rate": 88.546,
+    "safe_amount": 13050874,
+    "safe_rate": 88.541,
     "assess": 99.978,
-    "basis": "예가 ±2% 용역 과거 3848건 사정률 중앙값 99.978% × 하한율 88%",
-    "cases": 3848
+    "basis": "예가 ±2% 용역 과거 3802건 사정률 중앙값 99.978% × 하한율 88%",
+    "cases": 3802
    },
    "first_seen": "2026-12-18"
   },
@@ -654,11 +654,11 @@
    "recommend": {
     "amount": 68191059,
     "rate": 89.725,
-    "safe_amount": 68629454,
-    "safe_rate": 90.302,
+    "safe_amount": 68625143,
+    "safe_rate": 90.296,
     "assess": 99.978,
-    "basis": "예가 ±2% 용역 과거 3848건 사정률 중앙값 99.978% × 하한율 89.745%",
-    "cases": 3848
+    "basis": "예가 ±2% 용역 과거 3802건 사정률 중앙값 99.978% × 하한율 89.745%",
+    "cases": 3802
    },
    "first_seen": "2026-12-18"
   },
@@ -877,106 +877,6 @@
    "range": null,
    "recommend": null,
    "first_seen": "2026-12-10"
-  },
-  {
-   "number": "R26BK01877792",
-   "revision": 2,
-   "title": "문성중학교 공간 재구조화 사업 설계 공모 안내",
-   "group": "설계",
-   "category": "설계공모",
-   "agency": "경상북도교육청 경상북도김천교육지원청 문성중학교",
-   "kind": "변경공고",
-   "region": "전국",
-   "regions": [],
-   "licenses": [
-    "건축사사무소/4817"
-   ],
-   "architect": true,
-   "closing": "",
-   "published": "2026-12-04 11:21:50",
-   "estimated": 128181818,
-   "budget": 141000000,
-   "notes": [
-    "공고문에서 참가등록 마감 확인"
-   ],
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877792&bidPbancOrd=002",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01877792&bidPbancOrd=002&fileType=&fileSeq=1&prcmBsneSeCd=05",
-   "begin": "",
-   "contract": "수의계약",
-   "method": "설계공모-제안설계공모",
-   "lower_rate": "",
-   "price_race": false,
-   "base": null,
-   "range": null,
-   "recommend": null,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "number": "R26BK01880425",
-   "revision": 1,
-   "title": "국가식품클러스터 근로자 기숙사 건립 설계공모",
-   "group": "설계",
-   "category": "설계공모",
-   "agency": "전북특별자치도 익산시",
-   "kind": "변경공고",
-   "region": "전국",
-   "regions": [],
-   "licenses": [],
-   "architect": false,
-   "closing": "",
-   "published": "2026-12-04 14:46:40",
-   "estimated": 745320000,
-   "budget": 819852000,
-   "notes": [
-    "공고문에서 참가등록 마감 확인"
-   ],
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880425&bidPbancOrd=001",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880425&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=05",
-   "begin": "",
-   "contract": "수의계약",
-   "method": "설계공모-일반설계공모",
-   "lower_rate": "",
-   "price_race": false,
-   "base": null,
-   "range": null,
-   "recommend": null,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "number": "R26BK01880689",
-   "revision": 0,
-   "title": "김포국제공항 관제탑 신축사업 기본 및 실시설계 용역",
-   "group": "설계",
-   "category": "건축설계",
-   "agency": "국토교통부 서울지방항공청",
-   "kind": "등록공고",
-   "region": "전국",
-   "regions": [],
-   "licenses": [
-    "건축사사무소/4817",
-    "기술사사무소(정보통신)/1320",
-    "엔지니어링사업(정보통신)/3572",
-    "전문소방시설설계업/1489"
-   ],
-   "architect": true,
-   "closing": "",
-   "published": "2026-12-04 16:22:57",
-   "estimated": 2143636364,
-   "budget": 2358000000,
-   "notes": [
-    "추가·대체 면허 및 분담 여부 확인"
-   ],
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880689&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880689&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05",
-   "begin": "",
-   "contract": "수의계약",
-   "method": "설계공모-제안설계공모",
-   "lower_rate": "",
-   "price_race": false,
-   "base": null,
-   "range": null,
-   "recommend": null,
-   "first_seen": "2026-12-05"
   },
   {
    "number": "R26BK01882636",
