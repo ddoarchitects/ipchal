@@ -81,8 +81,8 @@ class AwardTests(unittest.TestCase):
         item = {"price_race": True, "base": 20_000_000, "lower_rate": "90", "range": ["-3", "+3"],
                 "agency": "부산광역시교육청"}
         rec = award_stats.recommend(item, history)
-        # 사정률 99.5~100.5, 중앙값 100.0 → 20,000,000 × 100.0% × 90% = 18,000,000
-        self.assertEqual(rec["amount"], 18_000_000)
+        # 사정률 99.5~100.5(0.2 간격 6건), 60% 지점 100.14 → 20,000,000 × 100.14% × 90% = 18,025,200
+        self.assertAlmostEqual(rec["amount"], 18_025_200, delta=1)
         self.assertGreater(rec["safe_amount"], rec["amount"])
         self.assertIn("부산광역시교육청 과거 6건", rec["basis"])
         self.assertIsNone(award_stats.recommend(dict(item, price_race=False), history))

@@ -5,7 +5,7 @@
   - getOpengResultListInfoServc: 같은 개찰의 수요기관 이름
 
 계산 (복수예가 + 낙찰하한율 공고만):
-  추천금액 = 기초금액 × 사정률 중앙값 × 낙찰하한율   (과거 자료상 하한선 이상일 확률 약 50%)
+  추천금액 = 기초금액 × 사정률 60% 지점 × 낙찰하한율  (과거 자료상 하한선 이상일 확률 약 60%)
   안전금액 = 기초금액 × 사정률 90% 지점 × 낙찰하한율  (약 90%)
   같은 수요기관·같은 예가 범위 사례가 5건 이상이면 그 기관 값을, 아니면 같은 예가 범위 전체 값을 쓴다.
 예정가격은 예비가격 15개 중 4개 추첨으로 정해지므로 통계 참고값일 뿐 낙찰을 보장하지 않는다.
@@ -23,6 +23,9 @@ OPENING = "getOpengResultListInfoServc"
 KEEP_DAYS = 120       # 보관 기간
 DAYS_PER_RUN = 30     # 한 번 실행에 새로 받을 최대 날짜 수 (하루 약 7회 호출)
 MIN_AGENCY_CASES = 5
+# 추천금액에 쓰는 사정률 지점(%). 중앙값(50)은 절반이 하한 미달이라 2026-12-22에 60으로 올렸다.
+# 올릴수록 미달은 줄지만 더 낮게 쓴 업체에 밀릴 수 있다. 최근 30일 검증: 50→약 50%, 60→약 59%, 70→약 68% 통과.
+RECOMMEND_POINT = 60
 
 
 def award_api(key):
@@ -104,12 +107,12 @@ def recommend(item, history):
         rates, basis = [v[1] for v in records], f"예가 ±{spread}% 용역 과거 {len(records)}건"
     if len(rates) < MIN_AGENCY_CASES:
         return None
-    middle = statistics.median(rates)
-    high = statistics.quantiles(rates, n=10)[-1]   # 90% 지점
+    points = statistics.quantiles(rates, n=100)
+    target, high = points[RECOMMEND_POINT - 1], points[89]   # 추천 지점, 90% 지점
     price = lambda rate: math.ceil(base * rate / 100 * lower / 100)
     return {
-        "amount": price(middle), "rate": round(middle * lower / 100, 3),
+        "amount": price(target), "rate": round(target * lower / 100, 3),
         "safe_amount": price(high), "safe_rate": round(high * lower / 100, 3),
-        "assess": round(middle, 3), "basis": f"{basis} 사정률 중앙값 {middle:.3f}% × 하한율 {lower:g}%",
+        "assess": round(target, 3), "basis": f"{basis} 사정률 {RECOMMEND_POINT}% 지점 {target:.3f}% × 하한율 {lower:g}%",
         "cases": len(rates),
     }
