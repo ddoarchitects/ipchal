@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T07:25+09:00",
- "error": "",
+ "updated": "2026-12-26T07:27+09:00",
+ "error": "조달청 API에 접속하지 못했습니다. (curl: (28) Connection timed out after 40002 milliseconds)",
  "office": "부산광역시",
  "exclude_words": [
   "건설사업관리",
@@ -136,13 +136,13 @@
     "+2"
    ],
    "recommend": {
-    "amount": 68274379,
+    "amount": 68274325,
     "rate": 89.835,
-    "safe_amount": 68629625,
+    "safe_amount": 68629324,
     "safe_rate": 90.302,
     "assess": 100.1,
-    "basis": "예가 ±2% 용역 과거 3983건 사정률 60% 지점 100.100% × 하한율 89.745%",
-    "cases": 3983
+    "basis": "예가 ±2% 용역 과거 3941건 사정률 60% 지점 100.100% × 하한율 89.745%",
+    "cases": 3941
    },
    "first_seen": "2026-12-18"
   },
@@ -249,13 +249,13 @@
     "+2"
    ],
    "recommend": {
-    "amount": 9823570,
+    "amount": 9823562,
     "rate": 88.088,
-    "safe_amount": 9874684,
+    "safe_amount": 9874641,
     "safe_rate": 88.546,
     "assess": 100.1,
-    "basis": "예가 ±2% 용역 과거 3983건 사정률 60% 지점 100.100% × 하한율 88%",
-    "cases": 3983
+    "basis": "예가 ±2% 용역 과거 3941건 사정률 60% 지점 100.100% × 하한율 88%",
+    "cases": 3941
    },
    "first_seen": "2026-12-24"
   },
@@ -360,13 +360,13 @@
     "+3"
    ],
    "recommend": {
-    "amount": 564869525,
-    "rate": 85.428,
-    "safe_amount": 570225765,
-    "safe_rate": 86.238,
-    "assess": 99.921,
-    "basis": "강원특별자치도교육청 강원특별자치도영월교육지원청 과거 7건 사정률 60% 지점 99.921% × 하한율 85.495%",
-    "cases": 7
+    "amount": 565757295,
+    "rate": 85.562,
+    "safe_amount": 570510401,
+    "safe_rate": 86.281,
+    "assess": 100.078,
+    "basis": "강원특별자치도교육청 강원특별자치도영월교육지원청 과거 6건 사정률 60% 지점 100.078% × 하한율 85.495%",
+    "cases": 6
    },
    "first_seen": "2026-12-24"
   },
@@ -745,13 +745,13 @@
     "+3"
    ],
    "recommend": {
-    "amount": 4023669198,
-    "rate": 80.406,
-    "safe_amount": 4062522248,
-    "safe_rate": 81.182,
-    "assess": 99.945,
-    "basis": "충청북도 청주시 과거 143건 사정률 60% 지점 99.945% × 하한율 80.45%",
-    "cases": 143
+    "amount": 4023740054,
+    "rate": 80.407,
+    "safe_amount": 4062974758,
+    "safe_rate": 81.191,
+    "assess": 99.947,
+    "basis": "충청북도 청주시 과거 142건 사정률 60% 지점 99.947% × 하한율 80.45%",
+    "cases": 142
    },
    "first_seen": "2026-12-24"
   },
@@ -1114,99 +1114,6 @@
    "range": null,
    "recommend": null,
    "first_seen": "2026-12-24"
-  },
-  {
-   "number": "R26BK01889665",
-   "revision": 1,
-   "title": "맛뜰무안 먹거리 통합플랫폼 구축사업 건축 설계공모 공고",
-   "group": "설계",
-   "category": "설계공모",
-   "agency": "전남광주통합특별시 무안군",
-   "kind": "변경공고",
-   "region": "전국",
-   "regions": [],
-   "licenses": [],
-   "architect": false,
-   "closing": "",
-   "published": "2026-12-11 14:18:41",
-   "estimated": 270502727,
-   "budget": 297553000,
-   "notes": [
-    "공고문에서 참가등록 마감 확인"
-   ],
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01889665&bidPbancOrd=001",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889665&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=05",
-   "begin": "",
-   "contract": "수의계약",
-   "method": "설계공모-일반설계공모",
-   "lower_rate": "",
-   "price_race": false,
-   "base": null,
-   "range": null,
-   "recommend": null,
-   "first_seen": "2026-12-09"
-  },
-  {
-   "number": "R26BK01897461",
-   "revision": 1,
-   "title": "부산구화학교 공간재구조화(개축,리모델링) 및 내진보강공사 건축설계공모",
-   "group": "설계",
-   "category": "설계공모",
-   "agency": "부산광역시교육청 부산구화학교",
-   "kind": "변경공고",
-   "region": "전국",
-   "regions": [],
-   "licenses": [],
-   "architect": false,
-   "closing": "",
-   "published": "2026-12-11 11:11:00",
-   "estimated": 399347273,
-   "budget": 439282000,
-   "notes": [
-    "공고문에서 참가등록 마감 확인"
-   ],
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01897461&bidPbancOrd=001",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01897461&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=05",
-   "begin": "",
-   "contract": "수의계약",
-   "method": "설계공모-일반설계공모",
-   "lower_rate": "",
-   "price_race": false,
-   "base": null,
-   "range": null,
-   "recommend": null,
-   "first_seen": "2026-12-12"
-  },
-  {
-   "number": "R26BK01897569",
-   "revision": 0,
-   "title": "애월항 여객터미널 조성사업 건축 설계공모",
-   "group": "설계",
-   "category": "설계공모",
-   "agency": "제주특별자치도",
-   "kind": "등록공고",
-   "region": "전국",
-   "regions": [],
-   "licenses": [],
-   "architect": false,
-   "closing": "",
-   "published": "2026-12-11 10:05:40",
-   "estimated": 409090909,
-   "budget": 450000000,
-   "notes": [
-    "공고문에서 참가등록 마감 확인"
-   ],
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01897569&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01897569&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
-   "begin": "",
-   "contract": "수의계약",
-   "method": "설계공모-일반설계공모",
-   "lower_rate": "",
-   "price_race": false,
-   "base": null,
-   "range": null,
-   "recommend": null,
-   "first_seen": "2026-12-12"
   },
   {
    "number": "R26BK01901860",
