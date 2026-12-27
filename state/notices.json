@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T07:18:21.172994+09:00",
+ "updated": "2026-12-28T07:20:23.080756+09:00",
  "notices": {
   "R26BK01838248": {
    "number": "R26BK01838248",
@@ -25883,6 +25883,39 @@
    "method": "적격심사제-추정가격이 10억원 이상인 P.Q대상 기술용역의 평가기준",
    "prearng": "복수예가",
    "lower_rate": "79.995"
+  },
+  "R26BK01925262": {
+   "number": "R26BK01925262",
+   "revision": 0,
+   "title": "「사신들의 바다순례길 조성사업」태안고려문화관 건축설계 및 전시설계(제작)용역(제안공모)",
+   "category": "건축설계",
+   "agency": "충청남도 태안군",
+   "kind": "등록공고",
+   "cancelled": false,
+   "relevant": true,
+   "industry": false,
+   "licenses": [],
+   "regions": [],
+   "region_state": "API 지역 목록 없음",
+   "joint": "(수기)분담이행",
+   "closing": "",
+   "published": "2026-12-27 22:06:47",
+   "changed": "",
+   "flags": [],
+   "exclusions": [],
+   "fingerprint": "9b7a8147fea2bc2b53a0605aa3cecd0257524de84cb094d3a174ee8e505657bb",
+   "qualification": "",
+   "joint_deadline": "",
+   "pq_deadline": "",
+   "estimated": 1364133636,
+   "budget": 1500547000,
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01925262&bidPbancOrd=000",
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925262&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "",
+   "contract": "수의계약",
+   "method": "설계공모-제안설계공모",
+   "prearng": "비예가",
+   "lower_rate": ""
   }
  }
 }

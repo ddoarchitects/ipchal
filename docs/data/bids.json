@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T07:18+09:00",
+ "updated": "2026-12-28T07:20+09:00",
  "error": "",
  "office": "부산광역시",
  "exclude_words": [
@@ -136,13 +136,13 @@
     "+2"
    ],
    "recommend": {
-    "amount": 68275089,
+    "amount": 68275048,
     "rate": 89.836,
-    "safe_amount": 68629590,
+    "safe_amount": 68629229,
     "safe_rate": 90.302,
     "assess": 100.101,
-    "basis": "예가 ±2% 용역 과거 3914건 사정률 60% 지점 100.101% × 하한율 89.745%",
-    "cases": 3914
+    "basis": "예가 ±2% 용역 과거 3913건 사정률 60% 지점 100.101% × 하한율 89.745%",
+    "cases": 3913
    },
    "first_seen": "2026-12-18"
   },
@@ -249,13 +249,13 @@
     "+2"
    ],
    "recommend": {
-    "amount": 9823672,
+    "amount": 9823667,
     "rate": 88.089,
-    "safe_amount": 9874679,
+    "safe_amount": 9874627,
     "safe_rate": 88.546,
     "assess": 100.101,
-    "basis": "예가 ±2% 용역 과거 3914건 사정률 60% 지점 100.101% × 하한율 88%",
-    "cases": 3914
+    "basis": "예가 ±2% 용역 과거 3913건 사정률 60% 지점 100.101% × 하한율 88%",
+    "cases": 3913
    },
    "first_seen": "2026-12-24"
   },
@@ -1628,6 +1628,35 @@
    "range": null,
    "recommend": null,
    "first_seen": "2026-12-24"
+  },
+  {
+   "number": "R26BK01925262",
+   "revision": 0,
+   "title": "「사신들의 바다순례길 조성사업」태안고려문화관 건축설계 및 전시설계(제작)용역(제안공모)",
+   "group": "설계",
+   "category": "건축설계",
+   "agency": "충청남도 태안군",
+   "kind": "등록공고",
+   "region": "전국",
+   "regions": [],
+   "licenses": [],
+   "architect": false,
+   "closing": "",
+   "published": "2026-12-27 22:06:47",
+   "estimated": 1364133636,
+   "budget": 1500547000,
+   "notes": [],
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01925262&bidPbancOrd=000",
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925262&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "",
+   "contract": "수의계약",
+   "method": "설계공모-제안설계공모",
+   "lower_rate": "",
+   "price_race": false,
+   "base": null,
+   "range": null,
+   "recommend": null,
+   "first_seen": "2026-12-28"
   }
  ]
 }
