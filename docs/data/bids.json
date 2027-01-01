@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T07:26+09:00",
+ "updated": "2027-01-01T11:16+09:00",
  "error": "",
  "office": "부산광역시",
  "exclude_words": [
@@ -8,135 +8,6 @@
   "외부연구진"
  ],
  "items": [
-  {
-   "number": "R26BK01914162",
-   "revision": 0,
-   "title": "주택건설공사 감리자(건축) 모집 입찰(보광연립 소규모재건축사업)",
-   "group": "감리",
-   "category": "감리·사업관리",
-   "agency": "서울특별시 강북구",
-   "kind": "등록공고",
-   "region": "전국",
-   "regions": [],
-   "licenses": [],
-   "architect": false,
-   "closing": "2026-12-31 10:00:00",
-   "published": "2026-12-18 13:39:59",
-   "estimated": 1050196333,
-   "budget": 1155215966,
-   "notes": [],
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01914162&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01914162&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05",
-   "begin": "2026-12-29 10:00:00",
-   "contract": "일반경쟁",
-   "method": "제한적최저가(낙찰하한율)-제한적최저가(낙찰하한율)",
-   "lower_rate": "84.95",
-   "price_race": true,
-   "base": null,
-   "range": null,
-   "recommend": null,
-   "first_seen": "2026-12-20"
-  },
-  {
-   "number": "R26BK01917316",
-   "revision": 0,
-   "title": "주천초 강원형 학교시설 개축공사 상주감리용역",
-   "group": "감리",
-   "category": "감리·사업관리",
-   "agency": "강원특별자치도교육청 강원특별자치도영월교육지원청",
-   "kind": "등록공고",
-   "region": "전국",
-   "regions": [],
-   "licenses": [
-    "건축사사무소/4817"
-   ],
-   "architect": true,
-   "closing": "2026-12-31 10:00:00",
-   "published": "2026-12-23 09:15:23",
-   "estimated": 601113636,
-   "budget": 661225000,
-   "notes": [],
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01917316&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01917316&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
-   "begin": "2026-12-24 10:00:00",
-   "contract": "일반경쟁",
-   "method": "적격심사제-추정가격이 10억원 미만 5억원 이상인 P.Q 비대상 기술용역의 평가기준",
-   "lower_rate": "85.495",
-   "price_race": true,
-   "base": 661225000,
-   "range": [
-    "-3",
-    "+3"
-   ],
-   "recommend": {
-    "amount": 565103678,
-    "rate": 85.463,
-    "safe_amount": 570225765,
-    "safe_rate": 86.238,
-    "assess": 99.963,
-    "basis": "강원특별자치도교육청 강원특별자치도영월교육지원청 과거 7건 사정률 60% 지점 99.963% × 하한율 85.495%",
-    "cases": 7
-   },
-   "first_seen": "2026-12-24"
-  },
-  {
-   "number": "R26BK01926874",
-   "revision": 0,
-   "title": "[수의시담] 포천고 공간재구조화 건축물(본관동) 해체공사 감리용역",
-   "group": "감리",
-   "category": "해체",
-   "agency": "경기도교육청 경기도포천교육지원청",
-   "kind": "등록공고",
-   "region": "전국",
-   "regions": [],
-   "licenses": [],
-   "architect": false,
-   "closing": "2026-12-31 10:00:00",
-   "published": "2026-12-28 17:26:50",
-   "estimated": 31902727,
-   "budget": 35093000,
-   "notes": [],
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926874&bidPbancOrd=000",
-   "document": "",
-   "begin": "2026-12-28 18:00:00",
-   "contract": "수의계약",
-   "method": "수의시담-수의시담",
-   "lower_rate": "",
-   "price_race": false,
-   "base": null,
-   "range": null,
-   "recommend": null,
-   "first_seen": "2026-12-29"
-  },
-  {
-   "number": "R26BK01931162",
-   "revision": 0,
-   "title": "2027년 KICT 연구시설장비 통합관리시스템 유지보수",
-   "group": "연구",
-   "category": "연구",
-   "agency": "한국건설기술연구원",
-   "kind": "재공고",
-   "region": "전국",
-   "regions": [],
-   "licenses": [],
-   "architect": false,
-   "closing": "2026-12-31 11:00:00",
-   "published": "2026-12-30 19:53:06",
-   "estimated": 27157273,
-   "budget": 29873000,
-   "notes": [],
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01931162&bidPbancOrd=000",
-   "document": "",
-   "begin": "2026-12-31 10:00:00",
-   "contract": "수의계약",
-   "method": "수의시담-수의시담",
-   "lower_rate": "",
-   "price_race": false,
-   "base": null,
-   "range": null,
-   "recommend": null,
-   "first_seen": "2026-12-31"
-  },
   {
    "number": "R26BK01918451",
    "revision": 1,
@@ -196,12 +67,12 @@
     "+3"
    ],
    "recommend": {
-    "amount": 977853663,
-    "rate": 85.007,
+    "amount": 978250602,
+    "rate": 85.041,
     "safe_amount": 982653675,
     "safe_rate": 85.424,
-    "assess": 100.067,
-    "basis": "세종특별자치시 과거 75건 사정률 60% 지점 100.067% × 하한율 84.95%",
+    "assess": 100.107,
+    "basis": "세종특별자치시 과거 75건 사정률 60% 지점 100.107% × 하한율 84.95%",
     "cases": 75
    },
    "first_seen": "2026-12-22"
@@ -236,12 +107,12 @@
     "+3"
    ],
    "recommend": {
-    "amount": 850180356,
-    "rate": 85.007,
+    "amount": 850525468,
+    "rate": 85.041,
     "safe_amount": 854353655,
     "safe_rate": 85.424,
-    "assess": 100.067,
-    "basis": "세종특별자치시 과거 75건 사정률 60% 지점 100.067% × 하한율 84.95%",
+    "assess": 100.107,
+    "basis": "세종특별자치시 과거 75건 사정률 60% 지점 100.107% × 하한율 84.95%",
     "cases": 75
    },
    "first_seen": "2026-12-22"
@@ -276,12 +147,12 @@
     "+3"
    ],
    "recommend": {
-    "amount": 2573945805,
-    "rate": 83.005,
+    "amount": 2574990644,
+    "rate": 83.039,
     "safe_amount": 2586580590,
     "safe_rate": 83.413,
-    "assess": 100.067,
-    "basis": "세종특별자치시 과거 75건 사정률 60% 지점 100.067% × 하한율 82.95%",
+    "assess": 100.107,
+    "basis": "세종특별자치시 과거 75건 사정률 60% 지점 100.107% × 하한율 82.95%",
     "cases": 75
    },
    "first_seen": "2026-12-22"
@@ -316,12 +187,12 @@
     "+3"
    ],
    "recommend": {
-    "amount": 2512974193,
-    "rate": 83.005,
+    "amount": 2513994282,
+    "rate": 83.039,
     "safe_amount": 2525309685,
     "safe_rate": 83.413,
-    "assess": 100.067,
-    "basis": "세종특별자치시 과거 75건 사정률 60% 지점 100.067% × 하한율 82.95%",
+    "assess": 100.107,
+    "basis": "세종특별자치시 과거 75건 사정률 60% 지점 100.107% × 하한율 82.95%",
     "cases": 75
    },
    "first_seen": "2026-12-22"
@@ -512,13 +383,13 @@
     "+3"
    ],
    "recommend": {
-    "amount": 4023740054,
-    "rate": 80.407,
-    "safe_amount": 4064399923,
+    "amount": 4023633770,
+    "rate": 80.405,
+    "safe_amount": 4064409585,
     "safe_rate": 81.22,
-    "assess": 99.947,
-    "basis": "충청북도 청주시 과거 152건 사정률 60% 지점 99.947% × 하한율 80.45%",
-    "cases": 152
+    "assess": 99.944,
+    "basis": "충청북도 청주시 과거 151건 사정률 60% 지점 99.944% × 하한율 80.45%",
+    "cases": 151
    },
    "first_seen": "2026-12-24"
   },
@@ -1454,6 +1325,39 @@
    "first_seen": "2026-12-30"
   },
   {
+   "number": "R26BK01928888",
+   "revision": 0,
+   "title": "계원예술고등학교 특별교실 증축 사업 설계공모(제안공모)",
+   "group": "설계",
+   "category": "설계공모",
+   "agency": "학교법인계원학원",
+   "kind": "등록공고",
+   "region": "전국",
+   "regions": [],
+   "licenses": [
+    "건축사사무소/4817"
+   ],
+   "architect": true,
+   "closing": "",
+   "published": "2026-12-31 11:50:06",
+   "estimated": 390304545,
+   "budget": 429335000,
+   "notes": [
+    "공고문에서 참가등록 마감 확인"
+   ],
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01928888&bidPbancOrd=000",
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928888&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=05",
+   "begin": "",
+   "contract": "수의계약",
+   "method": "설계공모-제안설계공모",
+   "lower_rate": "",
+   "price_race": false,
+   "base": null,
+   "range": null,
+   "recommend": null,
+   "first_seen": "2027-01-01"
+  },
+  {
    "number": "R26BK01928919",
    "revision": 0,
    "title": "[설계공모] 서산초등학교 공간재구조화 교사 개축공사 설계용역",
@@ -1518,6 +1422,102 @@
    "range": null,
    "recommend": null,
    "first_seen": "2026-12-31"
+  },
+  {
+   "number": "R26BK01930048",
+   "revision": 0,
+   "title": "원주 가정형 Wee센터 이전 신축 설계용역",
+   "group": "설계",
+   "category": "건축설계",
+   "agency": "강원특별자치도교육청",
+   "kind": "등록공고",
+   "region": "전국",
+   "regions": [],
+   "licenses": [
+    "건축사사무소/4817"
+   ],
+   "architect": true,
+   "closing": "",
+   "published": "2026-12-31 08:44:24",
+   "estimated": 364698182,
+   "budget": 401168000,
+   "notes": [],
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01930048&bidPbancOrd=000",
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01930048&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "",
+   "contract": "수의계약",
+   "method": "설계공모-제안설계공모",
+   "lower_rate": "",
+   "price_race": false,
+   "base": null,
+   "range": null,
+   "recommend": null,
+   "first_seen": "2027-01-01"
+  },
+  {
+   "number": "R26BK01932242",
+   "revision": 0,
+   "title": "중부대학교 고양창의캠퍼스 교육연구시설 신축 건축설계 용역 입찰 공고",
+   "group": "설계",
+   "category": "건축설계",
+   "agency": "중부대학교 중부대학교고양캠퍼스",
+   "kind": "등록공고",
+   "region": "전국",
+   "regions": [],
+   "licenses": [
+    "건축사사무소/4817"
+   ],
+   "architect": true,
+   "closing": "",
+   "published": "2026-12-31 17:07:56",
+   "estimated": 909090909,
+   "budget": 1000000000,
+   "notes": [
+    "입찰참가 실적 제한",
+    "기타 참가 제한 확인"
+   ],
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01932242&bidPbancOrd=000",
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932242&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05",
+   "begin": "",
+   "contract": "제한경쟁",
+   "method": "협상에의한계약-협상에 의한 낙찰자 결정(건설엔지니어링)",
+   "lower_rate": "",
+   "price_race": false,
+   "base": null,
+   "range": null,
+   "recommend": null,
+   "first_seen": "2027-01-01"
+  },
+  {
+   "number": "R26BK01932398",
+   "revision": 0,
+   "title": "「화천군 청년농촌보금자리 조성사업」 건축 설계공모 공고",
+   "group": "설계",
+   "category": "설계공모",
+   "agency": "강원특별자치도 화천군",
+   "kind": "등록공고",
+   "region": "전국",
+   "regions": [],
+   "licenses": [],
+   "architect": false,
+   "closing": "",
+   "published": "2026-12-31 18:55:15",
+   "estimated": 554545455,
+   "budget": 610000000,
+   "notes": [
+    "공고문에서 참가등록 마감 확인"
+   ],
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01932398&bidPbancOrd=000",
+   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932398&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05",
+   "begin": "",
+   "contract": "수의계약",
+   "method": "설계공모-제안설계공모",
+   "lower_rate": "",
+   "price_race": false,
+   "base": null,
+   "range": null,
+   "recommend": null,
+   "first_seen": "2027-01-01"
   }
  ]
 }
