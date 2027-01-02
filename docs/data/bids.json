@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T11:16+09:00",
- "error": "",
+ "updated": "2027-01-02T11:18+09:00",
+ "error": "조달청 API에 접속하지 못했습니다. (curl: (28) Connection timed out after 40002 milliseconds)",
  "office": "부산광역시",
  "exclude_words": [
   "건설사업관리",
@@ -383,13 +383,13 @@
     "+3"
    ],
    "recommend": {
-    "amount": 4023633770,
-    "rate": 80.405,
-    "safe_amount": 4064409585,
+    "amount": 4023107184,
+    "rate": 80.394,
+    "safe_amount": 4064419247,
     "safe_rate": 81.22,
-    "assess": 99.944,
-    "basis": "충청북도 청주시 과거 151건 사정률 60% 지점 99.944% × 하한율 80.45%",
-    "cases": 151
+    "assess": 99.931,
+    "basis": "충청북도 청주시 과거 150건 사정률 60% 지점 99.931% × 하한율 80.45%",
+    "cases": 150
    },
    "first_seen": "2026-12-24"
   },
@@ -940,40 +940,6 @@
    "range": null,
    "recommend": null,
    "first_seen": "2026-12-24"
-  },
-  {
-   "number": "R26BK01914773",
-   "revision": 0,
-   "title": "부산항 북항 크루즈터미널 증축 설계용역",
-   "group": "설계",
-   "category": "건축설계",
-   "agency": "부산항만공사",
-   "kind": "등록공고",
-   "region": "전국",
-   "regions": [],
-   "licenses": [
-    "건축사사무소/4817",
-    "외국건축사/4824"
-   ],
-   "architect": true,
-   "closing": "",
-   "published": "2026-12-18 16:07:51",
-   "estimated": 152200000,
-   "budget": 167420000,
-   "notes": [
-    "추가·대체 면허 및 분담 여부 확인"
-   ],
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01914773&bidPbancOrd=000",
-   "document": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01914773&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=05",
-   "begin": "",
-   "contract": "수의계약",
-   "method": "설계공모-제안설계공모",
-   "lower_rate": "",
-   "price_race": false,
-   "base": null,
-   "range": null,
-   "recommend": null,
-   "first_seen": "2026-12-20"
   },
   {
    "number": "R26BK01919896",
